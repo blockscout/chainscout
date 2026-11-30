@@ -1,4 +1,25 @@
 {  
+  "60531373273": {
+    "name": "Latheon Testnet",
+    "description": "Test chain of Latheon, a zero-knowledge privacy protocol: shielded pools with selective disclosure to an auditor. Testnet only; the native coin LTH has no value.",
+    "logo": "https://latheon.xyz/apple-touch-icon.png",
+    "ecosystem": [
+      "Arbitrum",
+      "Arbitrum Orbit"
+    ],
+    "isTestnet": true,
+    "layer": 3,
+    "settlementLayerChainId": "421614",
+    "rollupType": "arbitrum",
+    "native_currency": "LTH",
+    "website": "https://latheon.xyz",
+    "explorers": [
+      {
+        "url": "https://explorer.testnet.latheon.xyz",
+        "hostedBy": "self"
+      }
+    ]
+  },
   "20261001": {
     "name": "Cookchain Mainnet",
     "description": "Cookchain is an EVM-compatible Layer 1 blockchain using QBFT consensus. COOK is its native gas currency.",
@@ -279,7 +300,7 @@
       }
     ]
   },
-  "24": {
+  "25": {
     "name": "Cronos",
     "description": "Ethereum-compatible blockchain network built on Cosmos SDK technology.",
     "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe542b7bec826fe873f1c_%25D1%2581ronos.png",
@@ -293,6 +314,27 @@
       {
         "url": "https://cronos.org/explorer/",
         "hostedBy": "self"
+      },
+      {
+        "url": "https://blockscout.cronos.com/",
+        "hostedBy": "blockscout"
+      }
+    ]
+  },
+  "338": {
+    "name": "Cronos Testnet",
+    "description": "Testnet for Cronos, an Ethereum-compatible blockchain network built on Cosmos SDK technology.",
+    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe542b7bec826fe873f1c_%25D1%2581ronos.png",
+    "ecosystem": "Cosmos",
+    "isTestnet": true,
+    "layer": 1,
+    "rollupType": null,
+    "native_currency": "TCRO",
+    "website": "https://cronos.org/",
+    "explorers": [
+      {
+        "url": "https://cronos-testnet.blockscout.com/",
+        "hostedBy": "blockscout"
       }
     ]
   },
@@ -10928,6 +10970,24 @@
       }
     ]
   },
+  "1875": {
+    "name": "Whitechain",
+    "description": "Mainnet of Whitechain, the EVM network backed by WhiteBIT. An OP Stack optimistic rollup that settles to Ethereum, with WBT as the native gas token and 1s block time.",
+    "logo": "https://whitechain.io/icon.svg",
+    "ecosystem": ["Ethereum", "Optimism"],
+    "isTestnet": false,
+    "layer": 2,
+    "settlementLayerChainId": "1",
+    "rollupType": "optimistic",
+    "native_currency": "WBT",
+    "website": "https://whitechain.io/",
+    "explorers": [
+      {
+        "url": "https://explorer.whitechain.io/",
+        "hostedBy": "self"
+      }
+    ]
+  },
   "21892": {
     "name": "DAC Interstellar Mainnet",
     "description": "DAC Blockchain is designed as a next-generation distributed ledger that goes beyond traditional transactional use cases, enabling programmable value, advanced governance models, and native support for complex digital assets and services.",
@@ -11063,6 +11123,54 @@
       {
         "url": "https://testnet-explorer.kuspin.app/",
         "hostedBy": "self-hosted"
+  "455": {
+    "name": "TSX Horizon",
+    "description": "The open TSX chain, an Avalanche L1. Anyone can deploy contracts and use them, with no sign-up. Fees are paid in TSX.",
+    "logo": "https://tsx.network/brand/icon.png",
+    "ecosystem": "Avalanche",
+    "isTestnet": false,
+    "layer": 1,
+    "rollupType": null,
+    "native_currency": "TSX",
+    "website": "https://tsx.network/",
+    "explorers": [
+      {
+        "url": "https://scan.tsx.network/horizon/",
+        "hostedBy": "self"
+      }
+    ]
+  },
+  "454": {
+    "name": "TSX Bastion",
+    "description": "The curated TSX chain, an Avalanche L1. Anyone can use it, but only approved builders can deploy contracts. Fees are paid in TSX.",
+    "logo": "https://tsx.network/brand/icon.png",
+    "ecosystem": "Avalanche",
+    "isTestnet": false,
+    "layer": 1,
+    "rollupType": null,
+    "native_currency": "TSX",
+    "website": "https://tsx.network/",
+    "explorers": [
+      {
+        "url": "https://scan.tsx.network/bastion/",
+        "hostedBy": "self"
+      }
+    ]
+  },
+  "445": {
+    "name": "TSX Testnet",
+    "description": "The TSX test chain, an Avalanche L1 for trying contracts before Horizon or Bastion. Free coins from the faucet at tsx.network/faucet.",
+    "logo": "https://tsx.network/brand/icon.png",
+    "ecosystem": "Avalanche",
+    "isTestnet": true,
+    "layer": 1,
+    "rollupType": null,
+    "native_currency": "TSX",
+    "website": "https://tsx.network/",
+    "explorers": [
+      {
+        "url": "https://scan.tsx.network/testnet/",
+        "hostedBy": "self"
       }
     ]
   }
