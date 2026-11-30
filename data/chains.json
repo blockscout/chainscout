@@ -279,7 +279,7 @@
       }
     ]
   },
-  "24": {
+  "25": {
     "name": "Cronos",
     "description": "Ethereum-compatible blockchain network built on Cosmos SDK technology.",
     "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe542b7bec826fe873f1c_%25D1%2581ronos.png",
@@ -293,6 +293,27 @@
       {
         "url": "https://cronos.org/explorer/",
         "hostedBy": "self"
+      },
+      {
+        "url": "https://blockscout.cronos.com/",
+        "hostedBy": "blockscout"
+      }
+    ]
+  },
+  "338": {
+    "name": "Cronos Testnet",
+    "description": "Testnet for Cronos, an Ethereum-compatible blockchain network built on Cosmos SDK technology.",
+    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe542b7bec826fe873f1c_%25D1%2581ronos.png",
+    "ecosystem": "Cosmos",
+    "isTestnet": true,
+    "layer": 1,
+    "rollupType": null,
+    "native_currency": "TCRO",
+    "website": "https://cronos.org/",
+    "explorers": [
+      {
+        "url": "https://cronos-testnet.blockscout.com/",
+        "hostedBy": "blockscout"
       }
     ]
   },
