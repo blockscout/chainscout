@@ -11100,7 +11100,7 @@
     "isTestnet": false,
     "layer": 1,
     "rollupType": null,
-    "native_currency": "KSP",
+    "native_currency": "KUSP",
     "website": "https://kuspin.app/",
     "explorers": [
       {
@@ -11117,7 +11117,7 @@
     "isTestnet": true,
     "layer": 1,
     "rollupType": null,
-    "native_currency": "tKSP",
+    "native_currency": "tKUSP",
     "website": "https://kuspin.app/",
     "explorers": [
       {
