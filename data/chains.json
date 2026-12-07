@@ -5895,23 +5895,6 @@
       }
     ]
   },
-  "34443": {
-    "name": "Mode",
-    "description": "Ethereum L2 with rewards for growing the network via new economic mechanisms.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/mode.svg",
-    "ecosystem": ["Optimism", "Superchain"],
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.mode.network/",
-    "explorers": [
-      {
-        "url": "https://explorer.mode.network/",
-        "hostedBy": "blockscout"
-      }
-    ]
-  },
   "35441": {
     "name": "Q",
     "description": "A decentralized ledger with transparency and predictability of enforceable private contracts.",
