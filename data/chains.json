@@ -4445,23 +4445,6 @@
       }
     ]
   },
-  "7001": {
-    "name": "ZetaChain Testnet",
-    "description": "L1 Blockchain connecting all chains including Bitcoin, Cosmos, and Ethereum.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/zeta.svg",
-    "ecosystem": "Cosmos",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "tZETA",
-    "website": "https://www.zetachain.com/",
-    "explorers": [
-      {
-        "url": "https://testnet.zetascan.com/",
-        "hostedBy": "blockscout"
-      }
-    ]
-  },
   "7171": {
     "name": "Bitrock",
     "description": "Bitrock is an IBFT 2.0 Proof of Authority (PoA) Ethereum side chain with near-zero native gas fees and lightning speed block times.",
