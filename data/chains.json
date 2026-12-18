@@ -3408,23 +3408,6 @@
       }
     ]
   },
-  "2800": {
-    "name": "LayerAI Mainnet",
-    "description": "LayerAI is the dedicated blockchain network for data monetization within AI models.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/layerai.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.layerai.org/",
-    "explorers": [
-      {
-        "url": "https://explorer.layerai.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "2810": {
     "name": "Morph",
     "description": "Solutions platform to make consumer blockchain applications accessible and valuable to developers, projects and users.",
