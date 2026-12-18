@@ -91,23 +91,6 @@
       }
     ]
   },
-  "787111": {
-    "name": "NVNM Chain Testnet",
-    "description": "EVM-compatible testnet built on MANTRA providing a verifiable, auditable evidence layer for AI-driven decisions and institutional finance workflows.",
-    "logo": "https://assets.mainnet.nvnmchain.io/nvnm-token-primary.svg",
-    "ecosystem": ["Ethereum", "EVM"],
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "MANTRAUSD",
-    "website": "https://www.nvnmchain.io/",
-    "explorers": [
-      {
-        "url": "https://evm.explorer.testnet.nvnmchain.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "2443": {
     "name": "Haus Chain Testnet",
     "description": "EVM-compatible Layer 1 testnet for Haus Chain, designed for fast smart-contract development, testing and onchain applications.",
@@ -283,23 +266,6 @@
       }
     ]
   },
-  "23": {
-    "name": "Kardiachain",
-    "description": "The world's first blockchain built-in solution for a phygital (physical-digital) future",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe53ccb489698989c05cf_kardiachain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://kardiachain.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.kardiachain.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "25": {
     "name": "Cronos",
     "description": "Ethereum-compatible blockchain network built on Cosmos SDK technology.",
@@ -406,23 +372,6 @@
       }
     ]
   },
-  "40": {
-    "name": "Telos EVM",
-    "description": "Telos Kiwi - A Block Producer on Telos with a focus on education & community.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/telos-evm.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "TLOS",
-    "website": "https://bp.kiwi/",
-    "explorers": [
-      {
-        "url": "https://telostx.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "42": {
     "name": "LUKSO",
     "description": "EVM blockchain based on Casper PoS geared towards the new creative economy.",
@@ -440,23 +389,6 @@
       }
     ]
   },
-  "44": {
-    "name": "Crab",
-    "description": "L1 EVM chain governed by Ring DAO connecting to Polkadot. Parachain of Kusama, now serves as Darwinia's primary test network.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/crab.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "CRAB",
-    "website": "https://darwinia.network/",
-    "explorers": [
-      {
-        "url": "https://crab-scan.darwinia.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "46": {
     "name": "Darwinia",
     "description": "L1 EVM chain governed by Ring DAO based on Substrate framework with cross-chain components. Darwinia is now a parachain of Polkadot.",
@@ -470,23 +402,6 @@
     "explorers": [
       {
         "url": "https://explorer.darwinia.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "54": {
-    "name": "ZYX Network",
-    "description": "Blockchain ecosystem for DeFi, NFT, P2E, games, metaverse.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b162d267265eb61dc772e_zyxscan.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://zyx.network/",
-    "explorers": [
-      {
-        "url": "https://zyxscan.com/",
         "hostedBy": "self"
       }
     ]
@@ -644,23 +559,6 @@
       }
     ]
   },
-  "111": {
-    "name": "BOB Testnet",
-    "description": "Hybrid L2 that combines the security of Bitcoin with the versatility of Ethereum.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c6b13d9cabc22dddfd3_BOB.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.gobob.xyz/",
-    "explorers": [
-      {
-        "url": "https://bob-sepolia.explorer.gobob.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "114": {
     "name": "Flare Network Coston2",
     "description": "Blockchain for data, EVM smart contract platform designed to expand the utility of blockchain.",
@@ -730,40 +628,6 @@
       }
     ]
   },
-  "132": {
-    "name": "iExec",
-    "description": "Decentralized protocol to help developers build dApps, own, and monetize data and digital assets.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6675b7071c856ee00e79d1c6_iex.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "xRLC",
-    "website": "https://iex.ec/",
-    "explorers": [
-      {
-        "url": "https://blockscout.bellecour.iex.ec/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "133": {
-    "name": "HashKey Chain Testnet",
-    "description": "HashKey Chain adopts ZK-proof technology to provide users with low-cost, efficient, and developer-friendly onchain solutions.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/hashkey.svg",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "HSK",
-    "website": "https://global.hashkey.com/en-US/",
-    "explorers": [
-      {
-        "url": "https://testnet-explorer.hsk.xyz/",
-        "hostedBy": "altlayer-raas"
-      }
-    ]
-  },
   "137": {
     "name": "Polygon PoS",
     "description": "EVM-compatible, proof-of-stake sidechain for Ethereum, with high throughput and low costs.",
@@ -794,40 +658,6 @@
     "explorers": [
       {
         "url": "https://blockscout.defi-oracle.io",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "140": {
-    "name": "Data Lake Chain",
-    "description": "Data Lake is an ecosystem focused on helping patients access better treatments more effectively.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/data-lake.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "LAKE",
-    "website": "https://data-lake.co/",
-    "explorers": [
-      {
-        "url": "https://explorer.data-lake.co/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "151": {
-    "name": "Enzoscan chain",
-    "description": "ENZO NETWORK is an Decentralized Smart Contract based business network. No one can change or edit any data or transactions.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/enzo.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ENZ",
-    "website": "https://enzonetwork.com/",
-    "explorers": [
-      {
-        "url": "https://enzoscan.com/",
         "hostedBy": "self"
       }
     ]
@@ -919,23 +749,6 @@
       }
     ]
   },
-  "185": {
-    "name": "Mint Chain",
-    "description": "L2 blockchain built on OP Stack for the NFT ecosystem.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c6b4292ddefeda50298_Mint.png",
-    "ecosystem": ["Optimism", "Superchain"],
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.mintchain.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.mintchain.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "205": {
     "name": "Stratis Auroria Testnet",
     "description": "StratisEVM brings the power of Ethereum with lower fees & faster transactions.",
@@ -967,40 +780,6 @@
       {
         "url": "https://explorer.energyweb.org/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "215": {
-    "name": "IDN Network",
-    "description": "Scalable blockchain powered via Proof-of-Stake Voting (PoSV) consensus.",
-    "logo": "https://idnexplorer.s3.ap-east-1.amazonaws.com/network_icon-logo2.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "IDN",
-    "website": "https://idn.world/",
-    "explorers": [
-      {
-        "url": "https://scan.idn-network.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "216": {
-    "name": "HappyChain Testnet",
-    "description": "A self-developed high TPS game public chain project based on Ethereum.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/happychain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "HAPPY",
-    "website": "https://linktr.ee/happychaindevs",
-    "explorers": [
-      {
-        "url": "https://explorer.testnet.happy.tech/",
-        "hostedBy": "caldera"
       }
     ]
   },
@@ -1072,23 +851,6 @@
       }
     ]
   },
-  "231": {
-    "name": "BPX Chain",
-    "description": "New generation EVM blockchain based on an innovative consensus algorithm, Proof of Space and Time.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6643a5974f20ec7de1c16313_bpx.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://bpxchain.cc",
-    "explorers": [
-      {
-        "url": "https://explorer.mainnet.bpxchain.cc/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "239": {
     "name": "TAC Mainnet",
     "description": "TAC is a purpose-built blockchain for EVM dApps to access TON and Telegram Ecosystem's 1B+ user base.",
@@ -1123,23 +885,6 @@
       }
     ]
   },
-  "255": {
-    "name": "Kroma",
-    "description": "Optimistic Rollup with ZK Fault Proof - adaptive and User-Friendly L2 solution",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe53c05ee8e81fb006a51_kroma-sepolia.png",
-    "ecosystem": "Optimism",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://kroma.network/",
-    "explorers": [
-      {
-        "url": "https://blockscout.kroma.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "267": {
     "name": "Neura Testnet",
     "description": "Neura is a sovereign, EVM-compatible Layer 1 blockchain purpose-built for stablecoins, DeFi, and real-time digital finance.",
@@ -1154,23 +899,6 @@
       {
         "url": "https://testnet-blockscout.infra.neuraprotocol.io/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "273": {
-    "name": "XR1",
-    "description": "Gaming studio combining Web3, AI, and immersive tech.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/xr1.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "arbitrum",
-    "native_currency": "XR1",
-    "website": "https://www.saltwatergames.com/",
-    "explorers": [
-      {
-        "url": "https://xr1.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
       }
     ]
   },
@@ -1380,23 +1108,6 @@
       }
     ]
   },
-  "414": {
-    "name": "Flynet",
-    "description": "The Flynet, will function as the network that records the use of $FLY between platform participants.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/flynet.png",
-    "ecosystem": "Base",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "arbitrum",
-    "native_currency": "F2",
-    "website": "https://flynet.org/",
-    "explorers": [
-      {
-        "url": "https://explorer.flynet.org/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
   "416": {
     "name": "SX Network",
     "description": "L2 blockchain built on Polygon Edge. Scaling betting, DeFi, and NFT applications.",
@@ -1411,23 +1122,6 @@
       {
         "url": "https://explorer.sx.technology/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "432": {
-    "name": "Converge Mainnet",
-    "description": "The settlement layer for traditional finance and digital dollars.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/converge.jpg",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "ETH",
-    "website": "https://www.convergeonchain.xyz/",
-    "explorers": [
-      {
-        "url": "https://explorer-converge-mainnet.t.conduit.xyz/",
-        "hostedBy": "conduit"
       }
     ]
   },
@@ -1567,23 +1261,6 @@
       }
     ]
   },
-  "568": {
-    "name": "Dogechain Testnet",
-    "description": "A chain for Dogecoin holders built with the Polygon Edge framework.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65bb07bb8049d4f4ebc9c67d_dogechain.png",
-    "ecosystem": "Polygon",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://dogechain.dog/",
-    "explorers": [
-      {
-        "url": "https://explorer-testnet.dogechain.dog/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "570": {
     "name": "Rollux",
     "description": "Optimistic rollup built on Syscoin, the Bitcoin-Powered ecosystem securing rollups (L2s and L3s) with unmatched data availability. ",
@@ -1616,23 +1293,6 @@
       {
         "url": "https://astar.blockscout.com/",
         "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "597": {
-    "name": "Milkomeda",
-    "description": "Protocol that brings EVM capabilities to non-EVM blockchains like Cardano, Solana, and Algorand.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe53d2dc72d4f3b86c067_milkomeda.png",
-    "ecosystem": "Cardano",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.milkomeda.com/",
-    "explorers": [
-      {
-        "url": "https://explorer-mainnet-cardano-evm.c1.milkomeda.com/",
-        "hostedBy": "self"
       }
     ]
   },
@@ -1806,23 +1466,6 @@
       }
     ]
   },
-  "862": {
-    "name": "Pixie Chain",
-    "description": "Decentralized video and photo sharing based on crypto tokenomics",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6662359eb6b2ca73c22f4851_pixie.xyz.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://pixie.xyz/",
-    "explorers": [
-      {
-        "url": "https://scan.chain.pixie.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "870": {
     "name": "Autonomys EVM",
     "description": "The infrastructure to scale decentralized AI3.0 applications on-chain—hyper-scalable permanent data storage, super fast data availability & flexible EVM-compatible decoupled execution.",
@@ -1840,23 +1483,6 @@
       }
     ]
   },
-  "884": {
-    "name": "Bit Rock",
-    "description": "Ethereum IBFT 2.0 Proof of Authority (PoA) side chain with near-zero native gas fees.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/66328ec83af47151c6364195_bitrock.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "BROCK",
-    "website": "https://www.bit-rock.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.bit-rock.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "893": {
     "name": "Adil Chain",
     "description": "A high-performance, eco-friendly, fully interoperable blockchain.",
@@ -1871,40 +1497,6 @@
       {
         "url": "https://adilchain-scan.io",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "899": {
-    "name": "Maxi Network",
-    "description": "Built by gamers, for gamers. Providing a highly secure blockchain ecosystem, designed to provide a user-friendly experience for game developers and players.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/66d2021683b44a5385924098_maxi-network.avif",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "MGAS",
-    "website": "https://maxi.network/",
-    "explorers": [
-      {
-        "url": "https://mainnet.maxi.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "919": {
-    "name": "Mode Sepolia Testnet",
-    "description": "Ethereum L2 with rewards for growing the network via new economic mechanisms.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/mode.svg",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.mode.network/",
-    "explorers": [
-      {
-        "url": "https://sepolia.explorer.mode.network/",
-        "hostedBy": "conduit"
       }
     ]
   },
@@ -2010,23 +1602,6 @@
       }
     ]
   },
-  "1011": {
-    "name": "GON",
-    "description": "Blockchain explorer for the Gon Chain.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6675b706c1fcb2419faa684c_gonscan.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://gonscan.com/",
-    "explorers": [
-      {
-        "url": "https://gonscan.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "10946": {
     "name": "Quadrans",
     "description": "Sustainability-focused chain built for businesses, institutions and public organizations.",
@@ -2041,23 +1616,6 @@
       {
         "url": "https://explorer.quadrans.io/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "1050": {
-    "name": "DIA LaserNet Mainnet",
-    "description": "Layer-2 rollup purpose-built for oracle infrastructure.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/dia.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "DIA",
-    "website": "https://www.diadata.org/",
-    "explorers": [
-      {
-        "url": "https://explorer.diadata.org/",
-        "hostedBy": "conduit"
       }
     ]
   },
@@ -2163,57 +1721,6 @@
       }
     ]
   },
-  "1125": {
-    "name": "Taker Mainnet",
-    "description": "Bitcoin yields scaling layer.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/taker.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "Taker",
-    "website": "https://taker.xyz/",
-    "explorers": [
-      {
-        "url": "https://explorer.taker.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "1130": {
-    "name": "Jellyfish",
-    "description": "SDK and ecosystem for building modern lite DeFi applications using TypeScript and JavaScript.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c2943ebb8fdef1019fa8_Jellyfish.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "DFI",
-    "website": "https://jellyfishsdk.com",
-    "explorers": [
-      {
-        "url": "https://blockscout.mainnet.ocean.jellyfishsdk.com",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "1131": {
-    "name": "DeFiChain",
-    "description": "Blockchain dedicated to fast, intelligent and transparent decentralized financial services, build for Bitcoin and Ethereum.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/67065729169e0a1ab9939dfd_DeFiChain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "DFI",
-    "website": "https://defichain.com/",
-    "explorers": [
-      {
-        "url": "https://testnet-dmc.mydefichain.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "1132": {
     "name": "Omchain",
     "description": "Blockchain-based platform for users seeking advanced solutions to manage their data and assets.",
@@ -2245,40 +1752,6 @@
       {
         "url": "https://blockscout.lisk.com/",
         "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "1190": {
-    "name": "BCTCHAIN Chain",
-    "description": "Built Different. Scaled for Everyone. Empowering creators. Enabling scale. Connecting the world.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/bctchain.png",
-    "ecosystem": "Optimism",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "optimistic",
-    "native_currency": "BCT",
-    "website": "https://bctchain.io/",
-    "explorers": [
-      {
-        "url": "https://scan.bctchain.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "1234": {
-    "name": "Step Network",
-    "description": "Fitness-centric chain powered by high throughput on an Avalanche subnet.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe545873737a15aded0b2_stepscan.io.png",
-    "ecosystem": "Avalanche",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://step.network/",
-    "explorers": [
-      {
-        "url": "https://stepscan.io/",
-        "hostedBy": "self"
       }
     ]
   },
@@ -2401,23 +1874,6 @@
     ],
     "logo": "https://github.com/mkd951/chainscout/blob/main/onnchain.png?raw=true"
   },
-  "1345": {
-    "name": "OpenZK",
-    "description": "Unites native ETH staking, liquid restaking, and stablecoin staking in one seamless platform.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/openzk.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "ozETH",
-    "website": "https://www.openzk.net/",
-    "explorers": [
-      {
-        "url": "https://openzk.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
   "1359": {
     "name": "ISPAY",
     "description": "Enterprise-grade Hybrid Finance (HyFi) infrastructure platform.",
@@ -2452,40 +1908,6 @@
       }
     ]
   },
-  "1424": {
-    "name": "Perennial Mainnet",
-    "description": "Perennial is a dedicated perps rollup, engineered for hyper-efficient trading.",
-    "logo": "https://blockscout-content.s3.us-east-1.amazonaws.com/perennial.png",
-    "ecosystem": "Base",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://perennial.finance/",
-    "explorers": [
-      {
-        "url": "https://explorer.perennial.foundation/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
-  "1425": {
-    "name": "Lit Protocol",
-    "description": "Lit network is used for decentralized signing, encryption, and computation.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b14371cbf1ef9f9b55fb5_litprotocol.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://litprotocol.com",
-    "explorers": [
-      {
-        "url": "https://chain.litprotocol.com",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "1480": {
     "name": "Vana",
     "description": "User-owned AI through user-owned data. Growing the DataDAO Ecosystem.",
@@ -2500,40 +1922,6 @@
       {
         "url": "https://vanascan.io/",
         "hostedBy": "protofire"
-      }
-    ]
-  },
-  "1490": {
-    "name": "Vitruveo",
-    "description": "Auto-rebasing protocol creating multiple revenue streams for creators and collectors.",
-    "logo": "https://explorer.vitruveo.xyz//assets/configs/network_icon.svg",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "VTRU",
-    "website": "https://vitruveo.xyz/",
-    "explorers": [
-      {
-        "url": "https://explorer-new.vitruveo.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "1501": {
-    "name": "BEVM",
-    "description": "BEVM is the first fully decentralized EVM-compatible Bitcoin L2 that uses BTC as Gas",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/660dccad45ad88813241cab7_BEVM.png",
-    "ecosystem": "Bitcoin/BCH",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "BTC",
-    "website": "https://bevm.io/",
-    "explorers": [
-      {
-        "url": "https://scan-canary.bevm.io/",
-        "hostedBy": "self"
       }
     ]
   },
@@ -2686,23 +2074,6 @@
     "explorers": [
       {
         "url": "https://scan.iic-blockchain.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "1687": {
-    "name": "Mint Chain Sepolia",
-    "description": "L2 blockchain built on OP Stack for the NFT ecosystem.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c6b4292ddefeda50298_Mint.png",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.mintchain.io/",
-    "explorers": [
-      {
-        "url": "https://sepolia-testnet-explorer.mintchain.io/",
         "hostedBy": "self"
       }
     ]
@@ -2897,57 +2268,6 @@
       }
     ]
   },
-  "1908": {
-    "name": "Bitcichain Testnet",
-    "description": "The First and Leading Blockchain in Turkiye",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/bitci.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://bitcichain.com/",
-    "explorers": [
-      {
-        "url": "https://testnet.bitciexplorer.com",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "1923": {
-    "name": "Swell Chain",
-    "description": "The restaking chain, powered by Proof of Restake. Built on the Superchain.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/674601f748066e327faf4ecc_Swell.png",
-    "ecosystem": "Optimism",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "ETH",
-    "website": "http://swellnetwork.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.swellnetwork.io/",
-        "hostedBy": "altlayer-raas"
-      }
-    ]
-  },
-  "1924": {
-    "name": "Swell Testnet",
-    "description": "The restaking chain, powered by Proof of Restake. Built on the Superchain.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/674601f748066e327faf4ecc_Swell.png",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "ETH",
-    "website": "http://swellnetwork.io/",
-    "explorers": [
-      {
-        "url": "https://swell-testnet-explorer.alt.technology/",
-        "hostedBy": "altlayer-raas"
-      }
-    ]
-  },
   "1946": {
     "name": "Soneium Minato Testnet",
     "description": "Creating a world where everyone uses Web3 technologies and makes their own narratives.",
@@ -3017,40 +2337,6 @@
       }
     ]
   },
-  "2000": {
-    "name": "Dogechain",
-    "description": "A chain for Dogecoin holders built with the Polygon Edge framework.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65bb07bb8049d4f4ebc9c67d_dogechain.png",
-    "ecosystem": "Polygon",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://dogechain.dog/",
-    "explorers": [
-      {
-        "url": "https://explorer.dogechain.dog/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "2013": {
-    "name": "Particle Mainnet Alpha",
-    "description": "The Particle Network L1 powers Universal Accounts through a decentralized network of nodes and modules.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/particle-network.png",
-    "ecosystem": "Cosmos",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "USDG",
-    "website": "https://particle.network/",
-    "explorers": [
-      {
-        "url": "https://scan-mainnet-alpha.particle.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "2020": {
     "name": "Ronin Mainnet",
     "description": "Ronin is the blockchain for fun and practical blockchain applications.",
@@ -3085,23 +2371,6 @@
       }
     ]
   },
-  "2026": {
-    "name": "Edgeless",
-    "description": "Edgeless is the first fee free ecosystem for users.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/edgeless.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "EwEth",
-    "website": "https://www.edgeless.network/",
-    "explorers": [
-      {
-        "url": "https://edgeless-mainnet.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
   "2040": {
     "name": "Vanar",
     "description": "Web3 blockchain build for entertainment, gaming, mixed reality and more.",
@@ -3115,57 +2384,6 @@
     "explorers": [
       {
         "url": "https://explorer.vanarchain.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "2048": {
-    "name": "Stratos",
-    "description": "Decentralized infrastructure that provides storage, AI computation and database network, and data processing.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c66d5353be145e23f31_Stratos.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.thestratos.org/",
-    "explorers": [
-      {
-        "url": "https://web3-explorer-mesos.thestratos.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "2192": {
-    "name": "SnaxChain Mainnet",
-    "description": "Synthetix app chain launched on Optimism's Superchain infrastructure. Acts as a neutral hub for governance and protocol decisions and more.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/snaxchain.png",
-    "ecosystem": "Optimism",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.synthetix.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.snaxchain.io/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
-  "2233": {
-    "name": "Chainbase",
-    "description": "Omnichain data network for AI: Chainbase powers AI in crypto, just like Oracle powers Blockchain.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/67065557627f955d4b71f59f_Chainbase.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://chainbase.com/",
-    "explorers": [
-      {
-        "url": "https://testnet.explorer.chainbase.com/",
         "hostedBy": "self"
       }
     ]
@@ -3289,23 +2507,6 @@
       }
     ]
   },
-  "2420": {
-    "name": "Rufus",
-    "description": "Dogelon Mars’s Layer-2 chain, Rufus, is designed to reduce gas fees and support a GameFi ecosystem.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/rufus.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "ELON",
-    "website": "https://dogelonmars.com/",
-    "explorers": [
-      {
-        "url": "https://rufus.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
   "2488": {
     "name": "NOWChain",
     "description": "Revolutionizing blockchain with Proof of Mobile (PoM) consensus, putting power in the hands of mobile users worldwide.",
@@ -3320,23 +2521,6 @@
       {
         "url": "https://nowscan.io/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "2525": {
-    "name": "inEVM Mainnet",
-    "description": "Injective is the first blockchain built for finance. Powering DeFi, RWAs, AI & institutions.",
-    "logo": "https://blockscout-icons.s3.amazonaws.com/inEVM.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "INJ",
-    "website": "https://inevm.com/",
-    "explorers": [
-      {
-        "url": "https://inevm.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
       }
     ]
   },
@@ -3374,23 +2558,6 @@
       }
     ]
   },
-  "2748": {
-    "name": "Taker Testnet",
-    "description": "Bitcoin yields scaling layer.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/taker.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "Taker",
-    "website": "https://taker.xyz/",
-    "explorers": [
-      {
-        "url": "https://testnet-explorer.taker.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "2786": {
     "name": "Apertum",
     "description": "DAO-driven ecosystem enabling the launch of smart contracts with a deflationary model",
@@ -3404,23 +2571,6 @@
     "explorers": [
       {
         "url": "https://explorer.apertum.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "2810": {
-    "name": "Morph",
-    "description": "Solutions platform to make consumer blockchain applications accessible and valuable to developers, projects and users.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c296c156314813f01ea5_Morph.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.morphl2.io/",
-    "explorers": [
-      {
-        "url": "https://explorer-holesky.morphl2.io/",
         "hostedBy": "self"
       }
     ]
@@ -3442,57 +2592,6 @@
       }
     ]
   },
-  "2911": {
-    "name": "Hychain",
-    "description": "L2 built to enable mass adoption of massive web3 games.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/hychain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "TOPIA",
-    "website": "https://www.hychain.com/",
-    "explorers": [
-      {
-        "url": "https://hychain.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
-  "2999": {
-    "name": "Aevo",
-    "description": "Custom L2 based on the OP stack, enabling high throughput and performance while inheriting the security of Ethereum",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6615a2d6ad566c3c0c93dd08_aevo.png",
-    "ecosystem": "Optimism",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.aevo.xyz/",
-    "explorers": [
-      {
-        "url": "https://explorer.aevo.xyz/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
-  "3003": {
-    "name": "Canxiom",
-    "description": "Next-gen PoW featuring a demand-driven supply mechanism.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65b300c2e491dae3c23e8098_canxium.org.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "CAU",
-    "website": "https://canxium.org/",
-    "explorers": [
-      {
-        "url": "https://explorer.canxium.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "3068": {
     "name": "BiFrost Network",
     "description": "Fast, scalable EVM-compatible blockchainproviding an all-in-one environment for developers to build multichain DApps.",
@@ -3506,40 +2605,6 @@
     "explorers": [
       {
         "url": "https://explorer.mainnet.bifrostnetwork.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "3110": {
-    "name": "SatoshiVM",
-    "description": "Decentralized Bitcoin ZK Rollup L2 that is compatible with the EVM ecosystem and uses native BTC as gas.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c66ccaae1f08e483b38_SatoshiVM.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "BTC",
-    "website": "https://www.satoshivm.io/",
-    "explorers": [
-      {
-        "url": "https://testnet.svmscan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "3333": {
-    "name": "Aves Network",
-    "description": "Blockchain designed for green energy projects",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/667c86480c47636d8fd2d4c8_Aves.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "AVS",
-    "website": "https://avescoin.io",
-    "explorers": [
-      {
-        "url": "https://avescan.io",
         "hostedBy": "self"
       }
     ]
@@ -3595,40 +2660,6 @@
       }
     ]
   },
-  "3721": {
-    "name": "Xone Mainnet",
-    "description": "Building a blockchain where every on-chain action generates tangible, traceable value.",
-    "logo": "https://rose-petite-porcupine-710.mypinata.cloud/ipfs/bafkreihdoo23wgwumbe2jscr2egadls3on6j2orqg2ajj45c4ocaympaty",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "XOC",
-    "website": "https://xone.org",
-    "explorers": [
-      {
-        "url": "https://xonescan.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "3737": {
-    "name": "Crossbell",
-    "description": "Social activites platform composed of an EVM-compatible blockchain and a set of smart contracts.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65b300c2bd4518d55e7139d8_crossbell.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://crossbell.io/",
-    "explorers": [
-      {
-        "url": "https://scan.crossbell.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "3777": {
     "name": "INRI CHAIN",
     "description": "EVM Proof-of-Work chain focused on fair mining, fee burning, and low transaction costs.",
@@ -3642,23 +2673,6 @@
     "explorers": [
       {
         "url": "https://explorer.inri.life",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "3799": {
-    "name": "Tangle Testnet",
-    "description": "Modular restaking infrastructure for web3 development.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b162bbb46e5434c749ddf_tangle.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "tTNT",
-    "website": "https://tangle.tools",
-    "explorers": [
-      {
-        "url": "https://testnet-explorer.tangle.tools/",
         "hostedBy": "self"
       }
     ]
@@ -3677,57 +2691,6 @@
       {
         "url": "https://kalyscan.io/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "4024": {
-    "name": "TONSquare",
-    "description": "Platform that bridges the TON blockchain with EVM-compatible chains, enhancing dApp developement across ecosystems.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c6a965ea83d5fd26609_TONSquare.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "TON",
-    "website": "https://tonsquare.io/",
-    "explorers": [
-      {
-        "url": "https://testnet.explorer.tonsquare.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "4061": {
-    "name": "Nahmii",
-    "description": "Fully modular EVM-equivalent chain.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b14383dccf0c7fcbc7773_nahmii.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://nahmii.io",
-    "explorers": [
-      {
-        "url": "https://explorer.nahmii.io",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "4078": {
-    "name": "Muster Network",
-    "description": "As an Arbitrum Orbit Chain, Muster leverages the latest innovations to UX and accessibility and known as the home of cutting edge blockchain games like Cosmik Battle. ",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6668e165ebf597e667858c2b_muster.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.cometh.io/",
-    "explorers": [
-      {
-        "url": "https://muster-explorer.alt.technology/",
-        "hostedBy": "altlayer-raas"
       }
     ]
   },
@@ -3765,23 +2728,6 @@
       }
     ]
   },
-  "4355": {
-    "name": "BETHERINCE",
-    "description": "BETHERINCE is a cryptocurrency platform as a global payment aggregator, providing fast and secure solutions for digital transactions worldwide.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/betherince.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "BETH",
-    "website": "https://www.betherince.com/",
-    "explorers": [
-      {
-        "url": "https://bethscan.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "4399": {
     "name": "Cysic Mainnet",
     "description": "The full-stack ComputeFi network. Cysic turns GPUs, ASICs, and compute into liquid, yield-bearing assets.",
@@ -3796,23 +2742,6 @@
       {
         "url": "https://explorer-evm.cysic.xyz/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "4460": {
-    "name": "Orderly Testnet",
-    "description": "The permissionless liquidity layer for Web3 trading.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/orderly.svg",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://orderly.network/",
-    "explorers": [
-      {
-        "url": "https://testnet-explorer.orderly.org/",
-        "hostedBy": "blockscout"
       }
     ]
   },
@@ -3952,23 +2881,6 @@
       }
     ]
   },
-  "4913": {
-    "name": "OEV Network",
-    "description": "Arbitrum L2 optimistic-rollup by API3. The system ensures transparency and allows verification of the auction process.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/oev-network.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "ETH",
-    "website": "https://api3.org/",
-    "explorers": [
-      {
-        "url": "https://oev.explorer.api3.org/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
   "5031": {
     "name": "Somnia",
     "description": "For millions of users, the fastest (1M+ TPS) and most cost-efficient EVM L1 blockchain with Multistream Consensus, Bringing entire worlds’ data fully on-chain.",
@@ -3986,23 +2898,6 @@
       }
     ]
   },
-  "5101": {
-    "name": "Syndicate Frame",
-    "description": "An OP Stack L3 on Base with Celestia underneath unlocking high throughput and extremely low gas costs for Frame developers.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/660dccad2f65b7708ba60ea7_syndicate.png",
-    "ecosystem": "Base",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://syndicate.io/",
-    "explorers": [
-      {
-        "url": "https://explorer-frame.syndicate.io/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },  
   "5108": {
     "name": "AnyChain Mainnet",
     "description": "AnyChain is an EVM-compatible Layer 1 blockchain with 5-second blocks. ANC is its native gas currency.",
@@ -4016,40 +2911,6 @@
     "explorers": [
       {
         "url": "https://anychainscan.com",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "5112": {
-    "name": "Ham",
-    "description": "Experimental Layer 3 rollup, backed by a memcoin and bootstrapped by an NFT mint, built on the OP stack and Base.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/ham.png",
-    "ecosystem": "Base",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://ham.fun/",
-    "explorers": [
-      {
-        "url": "https://ham.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
-  "5124": {
-    "name": "Seismic Devnet 2",
-    "description": "L1 blockchain that enables everyday developers to build encrypted DeFi.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/seismic.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.seismic.systems/",
-    "explorers": [
-      {
-        "url": "https://explorer-2.seismicdev.net/",
         "hostedBy": "self"
       }
     ]
@@ -4068,40 +2929,6 @@
       {
         "url": "https://testnet-scan.mocachain.org",
         "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "5272": {
-    "name": "D-Ecosystem",
-    "description": "A community-driven open-source blockchain protocol.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/67065615251ced8a319d6bdd_D-Ecosystem.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "DCX",
-    "website": "https://d-ecosystem.io/",
-    "explorers": [
-      {
-        "url": "https://mainnet-explorer.d-ecosystem.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "5330": {
-    "name": "Superseed",
-    "description": "The first blockchain that repays your debt",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c2e85515cd30754ebf40_superseed.png",
-    "ecosystem": "Optimism",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.superseed.xyz/",
-    "explorers": [
-      {
-        "url": "https://explorer.superseed.xyz/",
-        "hostedBy": "self"
       }
     ]
   },
@@ -4173,23 +3000,6 @@
     ],
     "logo": "https://www.qie.digital/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fqie_logo.062376c2.png&w=3840&q=75"
   },
-  "5845": {
-    "name": "Tangle",
-    "description": "Modular restaking infrastructure for web3 development.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b162bbb46e5434c749ddf_tangle.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "TNT",
-    "website": "https://tangle.tools",
-    "explorers": [
-      {
-        "url": "https://explorer.tangle.tools",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "5887": {
     "name": "MANTRACHAIN Testnet",
     "description": "The first RWA Layer 1 Blockchain, capable of adherence and enforcement of real world regulatory requirements.",
@@ -4224,108 +3034,6 @@
       }
     ]
   },
-  "5920": {
-    "name": "Chainweb EVM Chain20",
-    "description": "An infinitely scalable PoW blockchain that improves upon Bitcoin's design.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/chainweb.jpeg",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "KDA",
-    "website": "https://www.kadena.io/",
-    "explorers": [
-      {
-        "url": "https://chain-20.evm-testnet-blockscout.chainweb.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "5921": {
-    "name": "Chainweb EVM Chain21",
-    "description": "An infinitely scalable PoW blockchain that improves upon Bitcoin's design.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/chainweb.jpeg",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "KDA",
-    "website": "https://www.kadena.io/",
-    "explorers": [
-      {
-        "url": "https://chain-21.evm-testnet-blockscout.chainweb.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "5922": {
-    "name": "Chainweb EVM Chain22",
-    "description": "An infinitely scalable PoW blockchain that improves upon Bitcoin's design.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/chainweb.jpeg",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "KDA",
-    "website": "https://www.kadena.io/",
-    "explorers": [
-      {
-        "url": "https://chain-22.evm-testnet-blockscout.chainweb.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "5923": {
-    "name": "Chainweb EVM Chain23",
-    "description": "An infinitely scalable PoW blockchain that improves upon Bitcoin's design.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/chainweb.jpeg",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "KDA",
-    "website": "https://www.kadena.io/",
-    "explorers": [
-      {
-        "url": "https://chain-23.evm-testnet-blockscout.chainweb.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "5924": {
-    "name": "Chainweb EVM Chain24",
-    "description": "An infinitely scalable PoW blockchain that improves upon Bitcoin's design.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/chainweb.jpeg",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "KDA",
-    "website": "https://www.kadena.io/",
-    "explorers": [
-      {
-        "url": "https://chain-24.evm-testnet-blockscout.chainweb.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "6174": {
-    "name": "ANDE Network Testnet",
-    "description": "Sovereign EVM rollup built on Celestia DA with Token Duality Precompile, BFT Multi-Validator Consensus, and MEV Redistribution.",
-    "logo": "https://raw.githubusercontent.com/ethereum-lists/chains/master/_data/icons/ande.png",
-    "ecosystem": "Celestia",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "sovereign",
-    "native_currency": "ANDE",
-    "website": "https://ande.network/",
-    "explorers": [
-      {
-        "url": "https://explorer.ande.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "6278": {
     "name": "Rails Network",
     "description": "EVM compatible blockchain with a proprietary consensus mechanism called Proof of Work by Authority (PoWbA).",
@@ -4339,91 +3047,6 @@
     "explorers": [
       {
         "url": "https://explore.steamexchange.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "6805": {
-    "name": "RACE",
-    "description": "Layer 2 RWA-focused protocol to unlock global liquidity.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e6472ac777279c4689aa7_RACE.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://raceecosystem.com/",
-    "explorers": [
-      {
-        "url": "https://racescan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "6806": {
-    "name": "RACE",
-    "description": "Layer 2 RWA-focused protocol to unlock global liquidity.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e6472ac777279c4689aa7_RACE.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://raceecosystem.com/",
-    "explorers": [
-      {
-        "url": "https://testnet.racescan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "6880": {
-    "name": "MTT Network",
-    "description": "MTT Network is a high-performance blockchain specifically developed for Web3 gaming tournaments.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/mtt.png",
-    "ecosystem": "Cosmos",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "MTT",
-    "website": "https://www.mtt.network/",
-    "explorers": [
-      {
-        "url": "https://explorer.mtt.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "6900": {
-    "name": "Animechain Testnet",
-    "description": "Animecoin aims to transform the global anime industry into a community-owned creative network.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/anime.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "ANIME",
-    "website": "https://www.anime.xyz/",
-    "explorers": [
-      {
-        "url": "https://testnet-explorer.anime.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "6923": {
-    "name": "LUST Chain",
-    "description": "LUST Chain is an EVM-compatible Layer 1 blockchain powered by LQC consensus, built for decentralized applications, DeFi, NFTs, public participation, and low-cost transactions. Official website: https://lustchain.org/. Ecosystem platform: https://platform.lustchain.org/.",
-    "logo": "https://explorer.lustchain.org/lust-assets/github/lst-icon.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "LST",
-    "website": "https://lustchain.org/",
-    "explorers": [
-      {
-        "url": "https://explorer.lustchain.org/",
         "hostedBy": "self"
       }
     ]
@@ -4445,23 +3068,6 @@
       }
     ]
   },
-  "7171": {
-    "name": "Bitrock",
-    "description": "Bitrock is an IBFT 2.0 Proof of Authority (PoA) Ethereum side chain with near-zero native gas fees and lightning speed block times.",
-    "logo": "https://raw.githubusercontent.com/BitrockChain/assets_explorer/refs/heads/main/chainscout7171.svg",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "BROCK",
-    "website": "https://bit-rock.io",
-    "explorers": [
-      {
-        "url": "https://explorer.bit-rock.io",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "7282": {
     "name": "Salvorias Chain",
     "description": "Salvorias is a next-gen blockchain engineered for performance, participation, and purpose.",
@@ -4475,23 +3081,6 @@
     "explorers": [
       {
         "url": "https://savscanner.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "7332": {
-    "name": "Horizen Eon",
-    "description": "EON is a fully EVM-compatible sidechain and smart contract platform built for massive scalability.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe546767c860b17404455_horizen.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ZEN",
-    "website": "https://horizenlabs.io/",
-    "explorers": [
-      {
-        "url": "https://eon-explorer.horizenlabs.io/",
         "hostedBy": "self"
       }
     ]
@@ -4510,23 +3099,6 @@
       {
         "url": "https://bx.shyft.network/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "7534": {
-    "name": "Rivalz",
-    "description": "The World Abstraction Layer for AI and AI Agents.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/rivalz.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "ETH",
-    "website": "https://rivalz.ai/",
-    "explorers": [
-      {
-        "url": "https://rivalz.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
       }
     ]
   },
@@ -4578,23 +3150,6 @@
       {
         "url": "https://numine.blockscout.com/",
         "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "8329": {
-    "name": "Lorenzo Mainnet",
-    "description": "The premier platform for Bitcoin liquid staking token issuance, trading, and settlement.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e6316890dd776bedd3173_Lorenzo.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "stBTC",
-    "website": "https://www.lorenzo-protocol.xyz/",
-    "explorers": [
-      {
-        "url": "https://scan.lorenzo-protocol.xyz/",
-        "hostedBy": "self"
       }
     ]
   },
@@ -4718,40 +3273,6 @@
       }
     ]
   },
-  "8853": {
-    "name": "Clique",
-    "description": "A Layer 3 on Base pioneering the advancement of AI in gaming.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/66197b046df50d2e63156380_clique.png",
-    "ecosystem": "Base",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.stp.network/",
-    "explorers": [
-      {
-        "url": "https://explorer.myclique.io",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
-  "8866": {
-    "name": "Pontem Lumio",
-    "description": "Optimistic rollup bringing together the ecosystems of Ethereum and Aptos.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/66197b04192c1560286bac0c_lumio.png",
-    "ecosystem": "Optimism",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://lumio.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.lumio.io",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
   "8889": {
     "name": "Vyvo Smart Chain",
     "description": "Health data management platform and chain connecting users and researchers.",
@@ -4867,40 +3388,6 @@
     "explorers": [
       {
         "url": "https://blockexplorer.bloxberg.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "9000": {
-    "name": "DxD Scan",
-    "description": "Tool for inspecting and analyzing EVM based blockchains.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b143739fe750bd9e55d22_dxdscan.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "DXD",
-    "website": "https://dxdscan.com/",
-    "explorers": [
-      {
-        "url": "https://dxdscan.com",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "9116": {
-    "name": "Pivotal Testnet",
-    "description": "Infrastructure layer for the Intention Economy, where Bitcoin, AI, and user sovereignty converge to turn ambition into autonomous action.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/pivotal.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "USDC",
-    "website": "https://www.pivotalchain.io/",
-    "explorers": [
-      {
-        "url": "https://testnet.pivotalscan.org/",
         "hostedBy": "self"
       }
     ]
@@ -5092,23 +3579,6 @@
       }
     ]
   },
-  "10112": {
-    "name": "Cypher Testnet",
-    "description": "The First Encrypted Transactions Chain for Confidential Computing.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/cypher.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "DEAI",
-    "website": "https://cypher.z1labs.ai/",
-    "explorers": [
-      {
-        "url": "https://testnet3.cypherscan.ai/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "10200": {
     "name": "Gnosis Chiado Testnet",
     "description": "Chiado is the testnet for Gnosis Chain -  a feature-rich, community run blockchain.",
@@ -5213,23 +3683,6 @@
       }
     ]
   },
-  "11141": {
-    "name": "Ankawings Network Testnet",
-    "description": "Lower costs, high security, and advanced applications with new networks.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/ankawings.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://ankawings.io/",
-    "explorers": [
-      {
-        "url": "https://ankawings.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "11221": {
     "name": "Shine Chain",
     "description": "Blockchain platform combining blockchain technology with artificial intelligence (AI).",
@@ -5298,57 +3751,6 @@
       }
     ]
   },
-  "12024": {
-    "name": "Gelios",
-    "description": "Community-owned dApp layer on Bitcoin network.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c293e0eff7d7b9c15382_Gelios.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "gBTC",
-    "website": "https://www.gelios.io/",
-    "explorers": [
-      {
-        "url": "https://alpha.gelios.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "12323": {
-    "name": "Huddle01 Mainnet",
-    "description": "World’s first decentralized physical infrastructure network (DePIN) dedicated to making real-time communication (RTC) faster, cheaper and more secure.huddl",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/huddle01.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "arbitrum",
-    "native_currency": "ETH",
-    "website": "https://huddle01.com/",
-    "explorers": [
-      {
-        "url": "https://huddle01.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
-  "12343": {
-    "name": "Elastos ECO",
-    "description": "Decentralized internet infrastructure that gives users true digital ownership and privacy, secured by Bitcoin's hashpower.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/elastos.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ELA",
-    "website": "https://elastos.net/",
-    "explorers": [
-      {
-        "url": "https://eco.elastos.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "12553": {
     "name": "RSS3",
     "description": "A decentralized network indexing and structuring open information - environment for open AI, search and social.",
@@ -5363,23 +3765,6 @@
       {
         "url": "https://scan.rss3.io/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "13001": {
-    "name": "SnaxChain Testnet",
-    "description": "Synthetix app chain launched on Optimism's Superchain infrastructure. Acts as a neutral hub for governance and protocol decisions and more.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/snaxchain.png",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.synthetix.io/",
-    "explorers": [
-      {
-        "url": "https://testnet-explorer.snaxchain.io/",
-        "hostedBy": "conduit"
       }
     ]
   },
@@ -5419,40 +3804,6 @@
       }
     ]
   },
-  "13746": {
-    "name": "Game7",
-    "description": "Game7 is a onchain gaming ecosystem where both players and developers win.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/674603433c75eff26b5182af_Game7.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "TG7T",
-    "website": "https://game7.com/",
-    "explorers": [
-      {
-        "url": "https://testnet.game7.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "14235": {
-    "name": "Bitlazer",
-    "description": "Supercharged Bitcoin yield with Layer 3 speed and ultra-low transaction fees.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/bitlazer.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "arbitrum",
-    "native_currency": "LzrBTC",
-    "website": "https://bitlazer.io/",
-    "explorers": [
-      {
-        "url": "https://bitlazer.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
   "14800": {
     "name": "Vana Moksha Testnet",
     "description": "User-owned AI through user-owned data. Growing the DataDAO Ecosystem.",
@@ -5467,40 +3818,6 @@
       {
         "url": "https://moksha.vanascan.io/",
         "hostedBy": "protofire"
-      }
-    ]
-  },
-  "14801": {
-    "name": "Vana Satori Testnet",
-    "description": "User-owned AI through user-owned data. Growing the DataDAO Ecosystem.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/6746020bdae5f5ae45c175a4_vana.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "DAT",
-    "website": "https://www.vana.org/",
-    "explorers": [
-      {
-        "url": "https://satori.vanascan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "15151": {
-    "name": "Yorato Chain",
-    "description": "Dpos Blockchain meticulously tailored for payment solutions, with a strong focus on payments, gaming, and metaverse modules.",
-    "logo": "https://blockscout-content.s3.us-east-1.amazonaws.com/yorato.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "YRT",
-    "website": "https://yorato.ai/",
-    "explorers": [
-      {
-        "url": "https://yoratoscan.com/",
-        "hostedBy": "self"
       }
     ]
   },
@@ -5555,23 +3872,6 @@
       }
     ]
   },
-  "17406": {
-    "name": "Mal Network",
-    "description": "Designing a Scalable Layer 2 Blockchain for Real world Applications.",
-    "logo": "https://blockscout-icons.s3.amazonaws.com/Mal-Network.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://mal.network/",
-    "explorers": [
-      {
-        "url": "https://scan.mal.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "18880": {
     "name": "EXPchain Testnet",
     "description": "Blockchain designed to redefine the intersection of artificial intelligence and decentralized technologies.",
@@ -5585,23 +3885,6 @@
     "explorers": [
       {
         "url": "https://blockscout-testnet.expchain.ai/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "20197": {
-    "name": "Oasys SAND Verse",
-    "description": "Blockchain for Tokenized Asian Assets.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe545b7bec826fe8740c0_oasys.png",
-    "ecosystem": "Oasys",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "OAS",
-    "website": "https://www.oasys-chain.net/",
-    "explorers": [
-      {
-        "url": "https://explorer.sandverse.oasys.games/",
         "hostedBy": "self"
       }
     ]
@@ -5623,40 +3906,6 @@
       }
     ]
   },
-  "21363": {
-    "name": "Lestnet",
-    "description": "Lestnet is a Layer 1 (L1) EVM testnet which uses Geth as an execution layer and Lighthouse as a consensus layer.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/66db0c1907ec9f679a17791b_lest.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "LETH",
-    "website": "https://lestnet.org/",
-    "explorers": [
-      {
-        "url": "https://explore.lestnet.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "21802": {
-    "name": "Libya Blockchain Network",
-    "description": "Libya's First Business Blockchain Network",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/libya-blockchain-network.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "LBN",
-    "website": "https://www.lbnchain.com/",
-    "explorers": [
-      {
-        "url": "https://ghadames.lbnchain.com/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
   "22224": {
     "name": "Compose Hoodi Rollup B",
     "description": "A Horizontal Scaling Architecture for Synchronous Cross-Rollup Composability.",
@@ -5674,23 +3923,6 @@
       }
     ]
   },
-  "22469": {
-    "name": "Hii Blockchain",
-    "description": "TekNix Corporation delivers cutting-edge tech products & solutions in Blockchain, AI, Fintech, IoT, Green Innovation, empowering businesses and users worldwide.",
-    "logo": "",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "Hii",
-    "website": "https://www.teknixcorp.com/",
-    "explorers": [
-      {
-        "url": "https://explorer-sb.teknix.dev/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "22776": {
     "name": "MAP Relay Chain",
     "description": "Omnichain infrastructure for BTC, stablecoin, and tokenized asset swap.",
@@ -5704,23 +3936,6 @@
     "explorers": [
       {
         "url": "https://explorer.mapprotocol.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "24499": {
-    "name": "astrolayer",
-    "description": "AstroLayer builds infrastructure that empowers curators to discover and validate the value of content and assets.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/astrolayer.png",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.astrolayer.network/",
-    "explorers": [
-      {
-        "url": "https://explorer.astrolayer.network/",
         "hostedBy": "self"
       }
     ]
@@ -5759,40 +3974,6 @@
       }
     ]
   },
-  "27563": {
-    "name": "Onchain",
-    "description": "Metameme designed to unite people around the onchainization movement on Base.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c6a1b34b7b404a9bbb0_Onchain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://onchaincoin.io/",
-    "explorers": [
-      {
-        "url": "https://scan.onchaincoin.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "28802": {
-    "name": "Incentiv Testnet 2",
-    "description": "Build EVM-compatible dApps with Account Abstraction and pay lower gas fees via integrated DEX.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/incentiv.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "TCENT",
-    "website": "https://incentiv.io/",
-    "explorers": [
-      {
-        "url": "https://explorer-testnet.incentiv.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "32769": {
     "name": "Zilliqa 2 Mainnet",
     "description": "Zilliqa 2.0 features a native EVM execution layer, supporting standard EVM development tools and wallets while also retaining a custom execution layer",
@@ -5806,23 +3987,6 @@
     "explorers": [
       {
         "url": "https://zilliqa.blockscout.com/",
-        "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "33101": {
-    "name": "Zilliqa 2 Testnet",
-    "description": "Zilliqa 2.0 features a native EVM execution layer, supporting standard EVM development tools and wallets while also retaining a custom execution layer",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/zilliqa.svg",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ZIL",
-    "website": "https://www.zilliqa.com/",
-    "explorers": [
-      {
-        "url": "https://testnet.zilliqa.blockscout.com/",
         "hostedBy": "blockscout"
       }
     ]
@@ -5858,23 +4022,6 @@
       {
         "url": "https://apechain.blockscout.com/",
         "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "33401": {
-    "name": "SlingShot",
-    "description": "Gaming DAO where users to vote on game ideas, build, and launch them, earning rewards and revenue for the gaming community.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e650e7231ebe73ddda1c4_SlingShot.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "SLING",
-    "website": "https://slingshotdao.com/",
-    "explorers": [
-      {
-        "url": "https://explore.slingshotdao.com/",
-        "hostedBy": "self"
       }
     ]
   },
@@ -5925,40 +4072,6 @@
     "explorers": [
       {
         "url": "https://cloud.oho.ai/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "40875": {
-    "name": "Oasys HOME Verse Testnet",
-    "description": "HOME Verse is a web3 gaming platform open to any users.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe545b7bec826fe8740c0_oasys.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "OAS",
-    "website": "https://www.oasys.games/",
-    "explorers": [
-      {
-        "url": "https://explorer.testnet.oasys.homeverse.games/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "42026": {
-    "name": "Donatuz",
-    "description": "Streamlining Monetization for Sustainable Creator Income!",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670657786f32e9d60c5b8926_Donatuz.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.donatuz.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.donatuz.com/",
         "hostedBy": "self"
       }
     ]
@@ -6050,23 +4163,6 @@
       }
     ]
   },
-  "42766": {
-    "name": "zkFair",
-    "description": "The first community ZK-Rollup based on Polygon CDK and Celestia DA.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe54891771c008f7ad668_zkfair.png",
-    "ecosystem": "Celestia",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "USDC",
-    "website": "https://zkfair.io/",
-    "explorers": [
-      {
-        "url": "https://scan.zkfair.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "42793": {
     "name": "Etherlink",
     "description": "A truly decentralized layer 2 blockchain powered by Tezos smart rollup technology.",
@@ -6101,23 +4197,6 @@
       }
     ]
   },
-  "43337": {
-    "name": "RuneChain",
-    "description": "Bitcoin L2 that scales Bitcoin for trading.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e64dbd8568093c6f2e16a_RuneChain.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "BVM",
-    "website": "https://runechain.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.runechain.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "43419": {
     "name": "GUNZ Mainnet",
     "description": "First blockchain for AAA games that puts players first! Blockchain platform supporting Gunzilla Games' battle royale 2.0, Off The Grid (OTG).",
@@ -6132,23 +4211,6 @@
       {
         "url": "https://testnet.gunzscan.io/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "45513": {
-    "name": "Blessnet",
-    "description": "Bless enables everyday devices to power the websites and services they engage with.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/blessnet.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "BLESS",
-    "website": "https://bless.network/",
-    "explorers": [
-      {
-        "url": "https://blessnet.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
       }
     ]
   },
@@ -6237,40 +4299,6 @@
       }
     ]
   },
-  "51012": {
-    "name": "PlutoChain",
-    "description": "PlutoChain is a Hybrid Layer 2 Solution that introduces smart contracts to Bitcoin.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/plutochain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "PLUTO",
-    "website": "https://www.plutochain.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.plutochain.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "51828": {
-    "name": "ChainBchaounty",
-    "description": "ChainBounty is a decentralized platform that helps solve security challenges in the crypto space.",
-    "logo": "https://blockscout-content.s3.us-east-1.amazonaws.com/chainbounty.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "BOUNTY",
-    "website": "https://chainbounty.io/",
-    "explorers": [
-      {
-        "url": "https://scan.chainbounty.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "52014": {
     "name": "Electroneum",
     "description": "Electroneum is a Layer-1 EVM-compatible blockchain, with 5+ million users and 5 second transaction  speed with single block finality.",
@@ -6305,23 +4333,6 @@
       }
     ]
   },
-  "53302": {
-    "name": "Superseed Sepolia",
-    "description": "The first blockchain that repays your debt",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c2e85515cd30754ebf40_superseed.png",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.superseed.xyz/",
-    "explorers": [
-      {
-        "url": "https://sepolia-explorer.superseed.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "53339": {
     "name": "KeeeX",
     "description": "Network for file and document verifiability and transparent processing.",
@@ -6339,23 +4350,6 @@
       }
     ]
   },
-  "54176": {
-    "name": "Over Mainnet",
-    "description": "OverProtocol is a Layer 1 blockchain that lets individuals run full nodes on their personal computers.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/over.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "OVER",
-    "website": "https://over.network/",
-    "explorers": [
-      {
-        "url": "https://scan.over.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "54211": {
     "name": "HAQQ Testnet",
     "description": "Ethics-first, EVM-equivalent chain, based on Cosmos SDK.",
@@ -6369,74 +4363,6 @@
     "explorers": [
       {
         "url": "https://explorer.testedge2.haqq.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "55139": {
-    "name": "KIVA Testnet",
-    "description": "A next gen Public Blockchain with fast, low-cost transactions, cross-chain bridges & Web3 wallet support.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/kiva.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "KIVA",
-    "website": "https://kivanet.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.kivanet.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "55244": {
-    "name": "Superposition",
-    "description": "Layer-3 Chain engineered to facilitate native liquidity and utility mechanisms for decentralised applications.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/66c4d1cf15c17a33bd7a19ba_Superposition.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.superposition.so/",
-    "explorers": [
-      {
-        "url": "https://explorer.superposition.so/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "55551": {
-    "name": "Photon",
-    "description": "L2 creating an open settlement layer on Bitcoin.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c2989815500ed3a2d0ea_Photon.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "PTON",
-    "website": "https://photonchain.io/",
-    "explorers": [
-      {
-        "url": "https://testnet2.photonchain.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "57000": {
-    "name": "Syscoin Rollux Testnet",
-    "description": "Bitcoin-powered ecosystem securing rollups with data availability and scalability.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/66294e180dccb16c8b504a85_rollux.png",
-    "ecosystem": "Bitcoin/BCH",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "tSYS",
-    "website": "https://www.rollux.com",
-    "explorers": [
-      {
-        "url": "https://rollux.tanenbaum.io/",
         "hostedBy": "self"
       }
     ]
@@ -6471,57 +4397,6 @@
     "explorers": [
       {
         "url": "https://explorer.linea.build/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "60808": {
-    "name": "BOB",
-    "description": "Hybrid L2 that combines the security of Bitcoin with the versatility of Ethereum.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/bob.svg",
-    "ecosystem": "Bitcoin",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.gobob.xyz/",
-    "explorers": [
-      {
-        "url": "https://explorer.gobob.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "60850": {
-    "name": "Perennial Testnet",
-    "description": "Perennial is a dedicated perps rollup, engineered for hyper-efficient trading.",
-    "logo": "https://blockscout-content.s3.us-east-1.amazonaws.com/perennial.png",
-    "ecosystem": "Base",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://perennial.finance/",
-    "explorers": [
-      {
-        "url": "https://explorer-sepolia.perennial.foundation/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "61406": {
-    "name": "Kai Chain",
-    "description": "Kaichain overcomes the upcoming flaws in major ecosystems, providing higher TPS, lower operational costs and environment-friendly transactions.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/673bb2f5023dabfd2163d106_kai%20chain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "KEC",
-    "website": "https://kaichain.net/",
-    "explorers": [
-      {
-        "url": "https://explorer.kaichain.net/",
         "hostedBy": "self"
       }
     ]
@@ -6577,23 +4452,6 @@
       }
     ]
   },
-  "67412": {
-    "name": "ITA",
-    "description": "Comprehensive ecosystem built on web3 technologies, combines entertainment and gaming  - P2E/TAP Games, AI Bot and Game Center.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/ita.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ITA",
-    "website": "https://itachain.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.itachain.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "69420": {
     "name": "Alchemy Sepolia",
     "description": "The complete blockchain developer platform trusted by leading fintechs and developers worldwide.",
@@ -6608,91 +4466,6 @@
       {
         "url": "https://alchemy-sepolia.explorer.alchemy.com/",
         "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "70700": {
-    "name": "Proof of Play Apex",
-    "description": "Decentralized games and gaming infrastructure",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6615a2d661862b720b5ab2e6_popapex.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.proofofplay.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.apex.proofofplay.com/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
-  "70701": {
-    "name": "Proof of Play",
-    "description": "Onchain game studio & technology company.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/6746025e199720ac05c0d1ea_Proof-of-Play.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.proofofplay.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.boss.proofofplay.com/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
-  "73682": {
-    "name": "Renta",
-    "description": "Global ecosystem for property rental worldwide without commissions and intermediaries.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e64af99aff96b3c1af76b_Renta.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "RENTA",
-    "website": "https://renta.network/",
-    "explorers": [
-      {
-        "url": "https://explorer.renta.network/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
-  "78600": {
-    "name": "Vanar Testnet",
-    "description": "Carbon-neutral, high-speed and low-cost L1 chain designed for entertainment and mainstream.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c681b4e9d3fdc24e82a_Vanar.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "VANRY",
-    "website": "https://vanarchain.com",
-    "explorers": [
-      {
-        "url": "https://explorer-vanguard.vanarchain.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "78651": {
-    "name": "Nillion Network Testnet",
-    "description": "Nillion is a secure computation network that decentralizes trust for high value data in the same way that blockchains decentralized transactions.",
-    "logo": "",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://nillion.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.testnet.nillion.network/",
-        "hostedBy": "self"
       }
     ]
   },
@@ -6727,23 +4500,6 @@
       {
         "url": "https://explorer.forta.org/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "82614": {
-    "name": "VEMP Horizon",
-    "description": "Horizon is a specialist blockchain rollup for community centric on-chain gaming.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/vemp-horizon.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "arbitrum",
-    "native_currency": "VEMP",
-    "website": "https://www.vemp.xyz/",
-    "explorers": [
-      {
-        "url": "https://vemp-horizon.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
       }
     ]
   },
@@ -6799,40 +4555,6 @@
       }
     ]
   },
-  "91111": {
-    "name": "Henez Finance",
-    "description": "Modular network for OmniDapps - OmniDefi liquidity layer.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e62f298cd58638dcc1554_Henez-Finance.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "ETH",
-    "website": "https://www.henez.fi/",
-    "explorers": [
-      {
-        "url": "https://henez.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
-  "91120": {
-    "name": "MetaDAP",
-    "description": "Digital asset management platform.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6675b7090c036d7ad0e7d05e_metadap.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "DAP",
-    "website": "https://metadap.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.chain.metadap.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "91342": {
     "name": "GIWA Sepolia",
     "description": "Global infrastructure for Web3 access.",
@@ -6881,57 +4603,6 @@
       {
         "url": "https://explorer.doma.xyz/",
         "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "98875": {
-    "name": "Nillion Network",
-    "description": "Nillion is a secure computation network that decentralizes trust for high value data in the same way that blockchains decentralized transactions.",
-    "logo": "",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://nillion.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.nillion.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "98985": {
-    "name": "Superposition Testnet",
-    "description": "Layer-3 Chain engineered to facilitate native liquidity and utility mechanisms for decentralised applications.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/66c4d1cf15c17a33bd7a19ba_Superposition.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": true,
-    "layer": 3,
-    "rollupType": null,
-    "native_currency": "SPN",
-    "website": "https://www.superposition.so/",
-    "explorers": [
-      {
-        "url": "https://testnet-explorer.superposition.so/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "100640": {
-    "name": "DIA LaserNet Testnet",
-    "description": "Layer-2 rollup purpose-built for oracle infrastructure.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/dia.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "DIA",
-    "website": "https://www.diadata.org/",
-    "explorers": [
-      {
-        "url": "https://testnet-explorer.diadata.org/",
-        "hostedBy": "conduit"
       }
     ]
   },
@@ -7003,23 +4674,6 @@
       }
     ]
   },
-  "103090": {
-    "name": "Crystaleum",
-    "description": "A multi-chain of interoperable blockchain protocols.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6675b70395092d2ca9de9d66_crystaleum.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://crystaleum.org/",
-    "explorers": [
-      {
-        "url": "https://view.crystaleum.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "110110": {
     "name": "Mars Credit",
     "description": "EVM fork of Ethereum POW L1, with larger blocks and faster consensus.",
@@ -7067,23 +4721,6 @@
     "explorers": [
       {
         "url": "https://explorer.metachain.one/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "123123": {
-    "name": "Rayls Devnet",
-    "description": "Scalable private and public blockchain for financial institutions and individuals.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/rayls.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "ETH",
-    "website": "https://www.rayls.com/",
-    "explorers": [
-      {
-        "url": "https://devnet-explorer.rayls.com/",
         "hostedBy": "self"
       }
     ]
@@ -7156,23 +4793,6 @@
       }
     ]
   },
-  "140125": {
-    "name": "Planck Testnet",
-    "description": "Modular L1 blockchain, built for startups & scaled for enterprises, powered by H100s and H200s to build, train & deploy AI.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/planck.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "PLN",
-    "website": "https://www.plancknetwork.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.enterprise.testnet.plancknetwork.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "150887": {
     "name": "Maximo Testnet",
     "description": "Maximo Protocol is a public infrastructure for on-chain attestations.",
@@ -7186,23 +4806,6 @@
     "explorers": [
       {
         "url": "https://maximoscan.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "191919": {
-    "name": "ALT Blockscan",
-    "description": "ALT Block is a blockchain that reduces costs, scales effortlessly, and makes your web3 application come alive.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/alt-blockscan.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ALTB",
-    "website": "https://altblockscan.com/",
-    "explorers": [
-      {
-        "url": "https://scan.altblockscan.com/",
         "hostedBy": "self"
       }
     ]
@@ -7241,40 +4844,6 @@
       }
     ]
   },
-  "202599": {
-    "name": "JuChain Testnet",
-    "description": "Layer 1 blockchain platform designed to be an on-chain traffic hub and a user growth engine.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/juchain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "JU",
-    "website": "https://www.juchain.org/#/",
-    "explorers": [
-      {
-        "url": "https://testnet.juscan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "210000": {
-    "name": "JuChain Mainnet",
-    "description": "Layer 1 blockchain platform designed to be an on-chain traffic hub and a user growth engine.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/juchain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "JU",
-    "website": "https://www.juchain.org/#/",
-    "explorers": [
-      {
-        "url": "https://explorer.juscan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "222222": {
     "name": "Hydradx",
     "description": "EVM-compatible blockchain for the HydraDX next-gen DeFi protocol.",
@@ -7288,23 +4857,6 @@
     "explorers": [
       {
         "url": "https://explorer.evm.hydration.cloud/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "247253": {
-    "name": "Saakuru Testnet",
-    "description": "Consumer-centric L1 with zero transaction fees.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b1629cd9c8054440fa42d_saakuru.png",
-    "ecosystem": "Oasys",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "OAS",
-    "website": "https://saakuru.com/",
-    "explorers": [
-      {
-        "url": "https://explorer-testnet.saakuru.network/",
         "hostedBy": "self"
       }
     ]
@@ -7377,23 +4929,6 @@
       }
     ]
   },
-  "355113": {
-    "name": "Bitfinity EVM",
-    "description": "An EVM serving as a Layer 2 for Bitcoin and other assets.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c28f98ad38ca053ff86b_Bitfinity.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "BTF",
-    "website": "https://bitfinity.network/",
-    "explorers": [
-      {
-        "url": "https://explorer.testnet.bitfinity.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "381931": {
     "name": "Metal Blockchain",
     "description": "BSA compliant Layer 0 blockchain for financial institutions.",
@@ -7407,40 +4942,6 @@
     "explorers": [
       {
         "url": "https://metalscan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "383353": {
-    "name": "Cheese Chain",
-    "description": "CheeseChain is a Layer 3 EVM chain using $CHEESE.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/cheese-chain.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "arbitrum",
-    "native_currency": "CHEESE",
-    "website": "https://cheesechain.xyz/",
-    "explorers": [
-      {
-        "url": "https://cheesechain.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
-  "412346": {
-    "name": "Adventure Layer",
-    "description": "Adventure Layer is a L2 on top of Berachain, custom made for AI Native Onchain Games.",
-    "logo": "https://blockscout-content.s3.us-east-1.amazonaws.com/adventure-layer.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "AGLD",
-    "website": "https://adventurelayer.xyz/",
-    "explorers": [
-      {
-        "url": "https://explorer-devnet.adventurelayer.xyz/",
         "hostedBy": "self"
       }
     ]
@@ -7460,23 +4961,6 @@
       {
         "url": "https://arbitrum-sepolia.blockscout.com/",
         "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "518848": {
-    "name": "Sovrun L2",
-    "description": "Shaping the future of gaming through AI, Blockchain & Autonomous Worlds.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/sovrun.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "arbitrum",
-    "native_currency": "SOVRN",
-    "website": "https://www.sovrun.org/",
-    "explorers": [
-      {
-        "url": "https://testnet-explorer.sovrun.org/",
-        "hostedBy": "protofire"
       }
     ]
   },
@@ -7513,23 +4997,6 @@
       {
         "url": "https://scrollscan.com",
         "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "543210": {
-    "name": "ZERϴ Network",
-    "description": "EVM-compatible rollup that eliminates the need for gas entirely within the network.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/zero.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "ETH",
-    "website": "https://zero.network/",
-    "explorers": [
-      {
-        "url": "https://zero-network.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
       }
     ]
   },
@@ -7618,23 +5085,6 @@
       }
     ]
   },
-  "668668": {
-    "name": "Conwai Mainnet",
-    "description": "Specialized L3 built for high-throughput AI computations and low-friction on-chain/off-chain communication.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/conwai.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": "arbitrum",
-    "native_currency": "CWT",
-    "website": "https://www.conwai.net/",
-    "explorers": [
-      {
-        "url": "https://conwai.calderaexplorer.xyz/",
-        "hostedBy": "caldera"
-      }
-    ]
-  },
   "685685": {
     "name": "Gensyn Testnet",
     "description": "It brings persistent identity to decentralized AI systems.",
@@ -7652,40 +5102,6 @@
       }
     ]
   },
-  "685689": {
-    "name": "Gensyn",
-    "description": "It brings persistent identity to decentralized AI systems.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/gensyn_testnet.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.gensyn.ai/",
-    "explorers": [
-      {
-        "url": "https://gensyn-mainnet.explorer.alchemy.com/",
-        "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "688688": {
-    "name": "Pharos Testnet",
-    "description": "Ultra-fast EVM-compatible blockchain platform, designed to seamlessly connect traditional and decentralized systems.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/pharos.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://pharosnetwork.xyz/",
-    "explorers": [
-      {
-        "url": "https://testnet.pharosscan.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "715131": {
     "name": "Zether",
     "description": "Proof of Work consensus powered by miners, driven by decentralization.",
@@ -7700,23 +5116,6 @@
       {
         "url": "https://zthscan.com/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "736826": {
-    "name": "Renta Bluetail",
-    "description": "Global ecosystem for property rental worldwide without commissions and intermediaries.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e64af99aff96b3c1af76b_Renta.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "RENTA",
-    "website": "https://renta.network/",
-    "explorers": [
-      {
-        "url": "https://explorer-bluetail.renta.network/",
-        "hostedBy": "conduit"
       }
     ]
   },
@@ -7754,57 +5153,6 @@
       }
     ]
   },
-  "777777": {
-    "name": "WINR",
-    "description": "An EVM-based high throughput L3 built for decentralized gambling apps and fast, gasless onchain games with custom tooling.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/winr.png",
-    "ecosystem": "Arbitrum",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": null,
-    "native_currency": "WINR",
-    "website": "https://winr.games/",
-    "explorers": [
-      {
-        "url": "https://explorer.winr.games/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "786786": {
-    "name": "Zebro Smart Chain",
-    "description": "DeFi project with own EVM blockchain and multi-chain token Zebrocoin.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/zebro.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://zebrocoin.app/",
-    "explorers": [
-      {
-        "url": "https://explorer.zebrocoin.app/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "789987": {
-    "name": "Codex",
-    "description": "Decentralised data storage protocol, created so the world community can preserve its most important knowledge without risk of censorship.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670655a57af651dbd39e9780_Codex.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://codex.storage/",
-    "explorers": [
-      {
-        "url": "https://explorer.testnet.codex.storage/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "800001": {
     "name": "OctaSpace",
     "description": "Cloud platform that provides access to distributed computing, data storage, VPN services.",
@@ -7818,40 +5166,6 @@
     "explorers": [
       {
         "url": "https://scan.octa.space/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "808813": {
-    "name": "BOB Sepolia",
-    "description": "Hybrid L2 that combines the security of Bitcoin with the versatility of Ethereum.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/bob.svg",
-    "ecosystem": "Bitcoin",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.gobob.xyz/",
-    "explorers": [
-      {
-        "url": "https://bob-sepolia.explorer.gobob.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "911867": {
-    "name": "Ithica",
-    "description": "Company designed to accelerate the crypto frontier,",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/6746030ff100748519b05585_Ithica.png",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.ithaca.xyz/",
-    "explorers": [
-      {
-        "url": "https://odyssey-explorer.ithaca.xyz/",
         "hostedBy": "self"
       }
     ]
@@ -7924,23 +5238,6 @@
       }
     ]
   },
-  "1398243": {
-    "name": "Automata Testnet",
-    "description": "Trusted Execution Environment (TEE) Coprocessors live on EigenLayer Mainnet with Multi-Prover AVS",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/667c8648386972e5a15b205d_Automata.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ATA",
-    "website": "https://ata.network",
-    "explorers": [
-      {
-        "url": "https://explorer-testnet.ata.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "1440000": {
     "name": "XRPL EVM Mainnet",
     "description": "Ripple EVM side chain for applications, with XRP native currency.",
@@ -7975,23 +5272,6 @@
       }
     ]
   },
-  "1637450": {
-    "name": "Xterio Testnet",
-    "description": "Decentralized game publisher connecting games and players through $XTER.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c6928e0d54f2aa1a85c_Xterio.png",
-    "ecosystem": "BNB",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "tBNB",
-    "website": "https://xter.io/",
-    "explorers": [
-      {
-        "url": "https://xterio-testnet-explorer.alt.technology/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "3441006": {
     "name": "Manta Sepolia",
     "description": "Modular L2 ecosystem for EVM-native ZK applications and dApps that want to deliver the lowest cost and best experience for users.",
@@ -8022,23 +5302,6 @@
     "explorers": [
       {
         "url": "https://exp.opjfin.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "4423333": {
-    "name": "Radiologex",
-    "description": "Revolutionizing global healthcare with Web3 and AI-powered IT productivity solutions.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e648cf6b27bf63ff56e47_Radiologex.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://radiologex.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.rdgx.io/",
         "hostedBy": "self"
       }
     ]
@@ -8196,23 +5459,6 @@
       }
     ]
   },
-  "11155112": {
-    "name": "Aevo Testnet",
-    "description": "Custom L2 based on the OP stack, enabling high throughput and performance while inheriting the security of Ethereum",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6615a2d6ad566c3c0c93dd08_aevo.png",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://www.aevo.xyz/",
-    "explorers": [
-      {
-        "url": "https://explorer-testnet.aevo.xyz/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
   "11155420": {
     "name": "OP Sepolia",
     "description": "Latest OP Testnet",
@@ -8282,23 +5528,6 @@
       }
     ]
   },
-  "16969696": {
-    "name": "Privix Chain Mainnet",
-    "description": "Privix is an AI powered EVM-compatible blockchain designed to prioritize privacy, security, and anonymity within a unified ecosystem.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/privix.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "PRI",
-    "website": "https://www.privix.co/",
-    "explorers": [
-      {
-        "url": "https://privixscan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "20180427": {
     "name": "Stability Testnet",
     "description": "The first tokenless public blockchain network.",
@@ -8329,108 +5558,6 @@
     "explorers": [
       {
         "url": "https://devnet3blockscout.platon.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "21000000": {
-    "name": "Corn Maizenet",
-    "description": "CORN is aN EVM blockchain network using a hybrid tokenized bitcoin (BTCN) as gas.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/corn.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "BTCN",
-    "website": "https://usecorn.com/",
-    "explorers": [
-      {
-        "url": "https://maizenet-explorer.usecorn.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "28122024": {
-    "name": "Ancient8 Celestia Testnet",
-    "description": "Gaming-focused, community-driven L2 built to onboard the next 100M Web3 citizens",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6615a2d606bf86d656b39414_ancient8.png",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://ancient8.gg/",
-    "explorers": [
-      {
-        "url": "https://scanv2-testnet.ancient8.gg/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
-  "33626250": {
-    "name": "Flashbots",
-    "description": "Enabling a permissionless, transparent, and sustainable ecosystem for MEV.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65f22016240fbab932f7711d_flashbots.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.flashbots.net/",
-    "explorers": [
-      {
-        "url": "https://explorer.toliman.suave.flashbots.net/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "33772211": {
-    "name": "Xone Testnet",
-    "description": "Building a blockchain where every on-chain action generates tangible, traceable value.",
-    "logo": "https://rose-petite-porcupine-710.mypinata.cloud/ipfs/bafkreihdoo23wgwumbe2jscr2egadls3on6j2orqg2ajj45c4ocaympaty",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "XOC",
-    "website": "https://xone.org",
-    "explorers": [
-      {
-        "url": "https://testnet.xonescan.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "65100002": {
-    "name": "Autonity Piccadilly",
-    "description": "Public, EVM proof-of-stake blockchain for decentralized clearing of smart derivatives contracts.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe5447b9a1213cb870710_autonity.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ATN",
-    "website": "https://autonity.org/",
-    "explorers": [
-      {
-        "url": "https://piccadilly.autonity.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "88888888": {
-    "name": "Tuna Chain",
-    "description": "Modular Layer 2 on Bitcoin, ZK-OP hybrid approach seamlessy incorporating Ethereum EVM capabilities.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c6b5adf835bba3f0004_TunaChain.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "BTC",
-    "website": "https://tunachain.io/",
-    "explorers": [
-      {
-        "url": "https://babytuna.explorer.tunachain.io/",
         "hostedBy": "self"
       }
     ]
@@ -8503,23 +5630,6 @@
       }
     ]
   },
-  "888888888": {
-    "name": "Ancient8 Mainnet",
-    "description": "Gaming-focused, community-driven L2 built to onboard the next 100M Web3 citizens",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6615a2d606bf86d656b39414_ancient8.png",
-    "ecosystem": "Optimism",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://ancient8.gg/",
-    "explorers": [
-      {
-        "url": "https://scan.ancient8.gg/",
-        "hostedBy": "conduit"
-      }
-    ]
-  },
   "994873017": {
     "name": "Lumia Mainnet",
     "description": "The first hyper-liquid restake rollup L2 for Real-World Assets.",
@@ -8534,23 +5644,6 @@
       {
         "url": "https://explorer.lumia.org/",
         "hostedBy": "gateway"
-      }
-    ]
-  },
-  "999999999": {
-    "name": "Zora Sepolia Testnet",
-    "description": "Fast, cost-efficient, and scalable L2 built to help bring media onchain.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/zora.svg",
-    "ecosystem": "Optimism",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "optimistic",
-    "native_currency": "ETH",
-    "website": "https://zora.co/",
-    "explorers": [
-      {
-        "url": "https://sepolia.explorer.zora.energy/",
-        "hostedBy": "conduit"
       }
     ]
   },
@@ -8639,40 +5732,6 @@
       }
     ]
   },
-  "1570754601": {
-    "name": "Haust network",
-    "description": "EVM-compatible Layer 2 blockchain powered by zk-rollups, integrating AggLayer, Data Availability, and Account Abstraction from the outset, and offering a seamless DeFi experience with native yield generation through the Haust Wallet and the innovative Haustoria mechanism.",
-    "logo": "https://haust.network/haust-icon-white512.png",
-    "ecosystem": "Polygon",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "HAUST",
-    "website": "https://haust.network/",
-    "explorers": [
-      {
-        "url": "https://explorer-testnet.haust.app/",
-        "hostedBy": "gateway"
-      }
-    ]
-  },
-  "1660990954": {
-    "name": "Status Sepolia Testnet",
-    "description": "First natively gasless Ethereum L2 with built-in public yield.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/status.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "ETH",
-    "website": "https://status.network/",
-    "explorers": [
-      {
-        "url": "https://sepoliascan.status.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "1666600000": {
     "name": "Harmony",
     "description": "Harmony is an open blockchain with data sharding and fast finality.",
@@ -8707,40 +5766,6 @@
       }
     ]
   },
-  "1888108590": {
-    "name": "Prom Devnet",
-    "description": "Modular ZkEVM L2 enabling interoperability across various chains, both EVM and non-EVM compatible networks.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c29898ad38ca053ffc46_Prom.png",
-    "ecosystem": "Polygon",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "T-PROM",
-    "website": "https://prom.io/",
-    "explorers": [
-      {
-        "url": "https://testnet.promscan.io/",
-        "hostedBy": "gateway"
-      }
-    ]
-  },
-  "1952959480": {
-    "name": "Lumia Testnet",
-    "description": "The first hyper-liquid restake rollup L2 for Real-World Assets.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e6325e31c88419962a8d0_Lumia.png",
-    "ecosystem": "Polygon",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "LUMIA",
-    "website": "https://lumia.org/",
-    "explorers": [
-      {
-        "url": "https://lumia-testnet-blockscout.eu-north-2.gateway.fm/",
-        "hostedBy": "gateway"
-      }
-    ]
-  },
   "2046399126": {
     "name": "Skale",
     "description": "Multichain network composed of an unlimited number high-performance Ethereum Blockchains.",
@@ -8755,23 +5780,6 @@
       {
         "url": "https://elated-tan-skat.explorer.mainnet.skalenodes.com/",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "2030232745": {
-    "name": "Lumia Beam Testnet",
-    "description": "The first hyper-liquid restake rollup L2 for Real-World Assets.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e6325e31c88419962a8d0_Lumia.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "LUMIA",
-    "website": "https://lumia.org/",
-    "explorers": [
-      {
-        "url": "https://beam-explorer.lumia.org/",
-        "hostedBy": "gateway"
       }
     ]
   },
@@ -8792,23 +5800,6 @@
       }
     ]
   },
-  "5447216671": {
-    "name": "Hilo Chain",
-    "description": "Protocol designed for user-driven systems. Control, build, and earn directly on-chain.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/hilo.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": false,
-    "layer": 3,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://www.hilo.app/",
-    "explorers": [
-      {
-        "url": "https://hiloscan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "5565244900": {
     "name": "Towns Testnet",
     "description": "Communication onchain. Build decentralized, encrypted messaging apps on Towns.",
@@ -8826,23 +5817,6 @@
       }
     ]
   },
-  "200820172034": {
-    "name": "OpenGPU Testnet",
-    "description": "Built for speed and scalability with a custom protocol integration. The blockchain leverages Lachesis consensus for parallel execution of transactions.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/opengpu.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ToGPU",
-    "website": "https://opengpu.network/",
-    "explorers": [
-      {
-        "url": "https://testnet.ogpuscan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "383414847825": {
     "name": "Zeniq Smartchain",
     "description": "ZENIQ Smartchain (ZSC) is a smart contract enabled sidechain of the ZENIQ main chain. It provides a permissionless platform for decentralized applications (DApps).",
@@ -8856,23 +5830,6 @@
     "explorers": [
       {
         "url": "https://zeniqscan.com",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "5dax": {
-    "name": "5dax",
-    "description": "Exchange built for novice and experienced traders.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65bc474ca6983c7153dd7d03_5dax.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://5dax.com/",
-    "explorers": [
-      {
-        "url": "https://scan.5dax.com/",
         "hostedBy": "self"
       }
     ]
@@ -8911,23 +5868,6 @@
       }
     ]
   },
-  "axiomesh": {
-    "name": "Axiomesh",
-    "description": "Modular Blockchain Built for Mass Commercial Adoption.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/667c864802229db2c58a6a38_axiomesh.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://axiomesh.io/home",
-    "explorers": [
-      {
-        "url": "https://scan.gemini.axiomesh.io/home",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "bchain": {
     "name": "BChain",
     "description": "Cross-chain Ethereum fork for layer 2 solutions",
@@ -8958,40 +5898,6 @@
     "explorers": [
       {
         "url": "https://explorer.bcubed.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "bitlayer": {
-    "name": "Bitlayer",
-    "description": "Bitcoin security-equivalent Layer 2 based on the BitVM paradigm.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c28f2a050e41419e6e08_Bitlayer.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.bitlayer.org/",
-    "explorers": [
-      {
-        "url": "https://testnet-scan.bitlayer.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "bittendo": {
-    "name": "Bittendo",
-    "description": "First gaming L2 on Bitcoin network.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/67065450366fbbc0841b0744_Bittendo.png",
-    "ecosystem": "Bitcoin",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://bittendo.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.bittendo.com/",
         "hostedBy": "self"
       }
     ]
@@ -9064,23 +5970,6 @@
       }
     ]
   },
-  "cleo-circle-testnet": {
-    "name": "CLEO Circle Testnet",
-    "description": "Luxury concierge - private luxury services and exclusive access that gives you a once-in-a-lifetime experience.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/66f8320b1684b1ed47312638_cleo-circle.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.cleocircle.com/",
-    "explorers": [
-      {
-        "url": "https://cleo-uat-l1-explorer.cleocircle.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "cyber": {
     "name": "Cyber",
     "description": "Cyber is the first restaked Ethereum Layer 2 designed for social and optimized for mass adoption.",
@@ -9115,23 +6004,6 @@
       }
     ]
   },
-  "decentraconnect": {
-    "name": "DecentraConnect",
-    "description": "Social smart contract platform - infrastructure platform based on technical, traffic and ecological resources.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/6706574b7f0a09ac3742d467_DecentraConnect.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://dex.decentraconnect.io/#/swap",
-    "explorers": [
-      {
-        "url": "https://decentraconnect.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "deri": {
     "name": "Deri",
     "description": "Decentralized derivatives protocol for Web3.",
@@ -9149,40 +6021,6 @@
       }
     ]
   },
-  "destra-network": {
-    "name": "Destra Network",
-    "description": "On-chain one-stop solution for all your DePin, Cloud and AI computing needs.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/66c4d1d21a4fcec7b085b54d_Destra-Network.png",
-    "ecosystem": "Arbitrum Orbit",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.destra.network/",
-    "explorers": [
-      {
-        "url": "https://blockscout-testnet-destra-dubai.raas.ankr.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "dkp-chain": {
-    "name": "DKP Chain",
-    "description": "Decentralized Kingdom is a decentralized value aggregation platform.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/6706563047b41873f58defe9_DKP-Chain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://dkpchain.io/en",
-    "explorers": [
-      {
-        "url": "https://explorer.dkpchain.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "dogether": {
     "name": "Dogether",
     "description": "Dogether is an open source peer-to-peer digital currency, stronger than Dogecoin.",
@@ -9196,23 +6034,6 @@
     "explorers": [
       {
         "url": "https://explorer.dogether.dog/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "dotblox": {
-    "name": "DotBlox",
-    "description": "A Trusted and Secure Cryptocurrency Exchange.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/67065785ff11c9b09a659853_DotBlox.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://dotblox.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.dotblox.io/",
         "hostedBy": "self"
       }
     ]
@@ -9268,23 +6089,6 @@
       }
     ]
   },
-  "elysium": {
-    "name": "Elysium",
-    "description": "Platform to optimize game, NFT, AI, or metaverse projects.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c2923ef95f50528e7fd8_Elysium.png",
-    "ecosystem": "Polkadot",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://elysiumchain.tech",
-    "explorers": [
-      {
-        "url": "https://blockscout.elysiumchain.tech",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "energi": {
     "name": "Energi",
     "description": "Security-first chain featuring speed, scalability, & dedicated cybersecurity",
@@ -9332,23 +6136,6 @@
     "explorers": [
       {
         "url": "https://explorer.ephemery.dev",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "eternal-ai": {
-    "name": "Eternal AI",
-    "description": "Decentralized platform that serves as the home of AI in perpetuity, built by the people, for the people.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e620fcf56ecb42a2b9bb5_Eternal-AI.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://eternalai.org/",
-    "explorers": [
-      {
-        "url": "https://explorer.eternalai.org/",
         "hostedBy": "self"
       }
     ]
@@ -9455,40 +6242,6 @@
       }
     ]
   },
-  "loop-testnet": {
-    "name": "Loop Testnet",
-    "description": "EVM-compatible programmability with Proof of Stake and Authority(PoSA) consensus.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6662359e5454125c929e37e2_loopnetwork.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.theloopnetwork.org/",
-    "explorers": [
-      {
-        "url": "https://explorer.testnetloop.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "meta-apes": {
-    "name": "Meta Apes",
-    "description": "Dedicated BNB Application Sidechain (BAS) for the Meta Apes gaming universe.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6662359db50d4c79ca4416cc_metaapesgame.png",
-    "ecosystem": "Binance Smart Chain",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://metaapesgame.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.bas.metaapesgame.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "metachain": {
     "name": "MetaChain",
     "description": "Decentralized chain that powers Metaverse Global platforms.",
@@ -9523,23 +6276,6 @@
       }
     ]
   },
-  "morpher": {
-    "name": "Morpher",
-    "description": "Stock-trading chain optimized for fast transactions - linked with Ethereum via the root hash of its Merkle Tree.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65afe53dd1aef563341c6bc9_morpher.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.morpher.com/",
-    "explorers": [
-      {
-        "url": "https://morpher.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "mxc": {
     "name": "MXC",
     "description": "The world's first layer 3 zkEVM, building a decentralized, global IoT infrastructure.",
@@ -9553,40 +6289,6 @@
     "explorers": [
       {
         "url": "https://explorer.mxc.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "ncog-earth-chain": {
-    "name": "NCOG Earth Chain",
-    "description": "EVM-compatible chain secured by the Forest consensus algorithm.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b1438ed54fbdee8b7d6b0_ncogchain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://ncogchain.earth/",
-    "explorers": [
-      {
-        "url": "https://bs-explorer.ncogchain.earth/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "nero-chain-testnet": {
-    "name": "Nero Chain Testnet",
-    "description": "Next-generation modular blockchain featuring a native abstract account mechanism.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6662359e48f9ccb21e2a5aa5_nerochain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": null,
-    "website": "https://www.nerochain.io/",
-    "explorers": [
-      {
-        "url": "https://testnetscan.nerochain.io/",
         "hostedBy": "self"
       }
     ]
@@ -9642,74 +6344,6 @@
       }
     ]
   },
-  "omakase": {
-    "name": "Omakase",
-    "description": "Blockchain validator company operating validators on various networks.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e64097a67c13c68e36dd0_Omakase.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://0xmakase.co.jp/",
-    "explorers": [
-      {
-        "url": "https://beratest.0xmakase.co.jp/en",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "peaq": {
-    "name": "peaq",
-    "description": "Scalable, green, decentralized layer-1 blockchain for DePIN and Machine RWA.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e65e496de6ca581fb2057_peaq.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.peaq.network/",
-    "explorers": [
-      {
-        "url": "https://scout.agung.peaq.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "pixel": {
-    "name": "Pixel",
-    "description": "Provides blockchain services including chain, token, and application development.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65f22016bf68b301a7e0be45_pixelsoftwares.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.pixelsoftwares.com/",
-    "explorers": [
-      {
-        "url": "https://scan.pixelsoftwares.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "pulsechain-9mm": {
-    "name": "Pulsechain 9mm",
-    "description": "Community run explorer for Pulsechain, an L1 based on a snapshot of the Ethereum state.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65bc474db3f46630fd86b0e4_pulsechain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://9mm.pro/",
-    "explorers": [
-      {
-        "url": "https://scan.9mm.pro/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "quai-newtork": {
     "name": "Quai Newtork",
     "description": "Proof-of-Work Layer 1 built for the global and compute economies.",
@@ -9723,40 +6357,6 @@
     "explorers": [
       {
         "url": "https://quaiscan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "rario": {
-    "name": "Rario",
-    "description": "Cricket collectible platform - collect, trade and own cricket player cards.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e6493216393f9b499277f_Rario.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.rario.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.testnet.rario.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "reform-blockchain": {
-    "name": "Reform Blockchain",
-    "description": "Peer-to-peer transactions and document sharing platform, with nodes in data centers throughout the world.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e649cac777279c468b7c1_Reform-Blockchain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://divm.com/reform-corp/",
-    "explorers": [
-      {
-        "url": "https://explore-hcobsandtest.reform-bc.com/",
         "hostedBy": "self"
       }
     ]
@@ -9863,23 +6463,6 @@
       }
     ]
   },
-  "skyhigh-mainnet": {
-    "name": "SkyHigh Mainnet",
-    "description": "High performance blockchain implementing the Push protocol.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b162af80ed0dcd2b21dff_skhscan.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://skhscan.com",
-    "explorers": [
-      {
-        "url": "https://skhscan.com",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "solutis": {
     "name": "Solutis",
     "description": "Services to accelerate and sustain customers' digital journey.",
@@ -9897,23 +6480,6 @@
       }
     ]
   },
-  "spectrescan-testnet": {
-    "name": "SpectreScan Testnet",
-    "description": "Tool for inspecting and analyzing Spectre Network.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b162a39fe750bd9e67a6c_spectre-scan.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://spectre-scan.io",
-    "explorers": [
-      {
-        "url": "https://testnet.spectre-scan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "syscoin": {
     "name": "Syscoin",
     "description": "Bitcoin-powered ecosystem securing rollups with data availability and scalability.",
@@ -9927,57 +6493,6 @@
     "explorers": [
       {
         "url": "https://explorer.syscoin.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "taiko-hekla-testnet": {
-    "name": "Taiko Hekla Testnet",
-    "description": "A Type 1 (Ethereum-equivalent) ZK-EVM that aims for maximum compatibility.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65f220164c5812191498972e_taiko.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": null,
-    "website": "https://taiko.xyz/",
-    "explorers": [
-      {
-        "url": "https://explorer.hekla.taiko.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "167000": {
-    "name": "Taiko Alethia",
-    "description": "A Type 1 (Ethereum-equivalent) ZK-EVM that aims for maximum compatibility.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/65f220164c5812191498972e_taiko.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": "zk",
-    "native_currency": "ETH",
-    "website": "https://taiko.xyz/",
-    "explorers": [
-      {
-        "url": "https://blockscout.mainnet.taiko.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "tcc": {
-    "name": "TCC",
-    "description": "Blockchain for project builders, TCC Chain supports smart contracts with low gas fees.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c6a38df2e5ddf441d2e_TCC.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://tccworld.org/",
-    "explorers": [
-      {
-        "url": "https://scan.tccworld.org/",
         "hostedBy": "self"
       }
     ]
@@ -10084,23 +6599,6 @@
       }
     ]
   },
-  "cryptnic": {
-    "name": "Cryptnic",
-    "description": "A scrypt based network, recording every transaction of the Cryptnic (CPNC) digital currency.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6675b7039840c34efe107a2e_cryptnic.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://cryptnic.com/",
-    "explorers": [
-      {
-        "url": "https://explorer.cryptnic.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "dsc-lab": {
     "name": "DSC-Lab",
     "description": "Decentralized digital DAO-driven community build up platform.",
@@ -10152,23 +6650,6 @@
       }
     ]
   },
-  "gic": {
-    "name": "GIC Smart Chain",
-    "description": "GIC Sports hosts this proprietary blockchain designed specifically for sports management, player contracts, and performance analytics.",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/gic.jpeg",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "GIC",
-    "website": "https://gicsports.io/",
-    "explorers": [
-      {
-        "url": "https://gscscan.com/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "5__": {
     "name": "3T",
     "description": "DAO building Web3 Social network and Quantum Wallet.",
@@ -10182,23 +6663,6 @@
     "explorers": [
       {
         "url": "https://scan.3tlab.xyz/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "0x414e": {
-    "name": "AirDAO",
-    "description": "AirDAO is a transparent and accessible L1 blockchain for everyone.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/674603b33b447e6838b6a2dc_AirDAO.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "AMB",
-    "website": "https://airdao.io/",
-    "explorers": [
-      {
-        "url": "https://blockscout-explorer.airdao.io/",
         "hostedBy": "self"
       }
     ]
@@ -10254,23 +6718,6 @@
       }
     ]
   },
-  "9000__": {
-    "name": "BTS Holdings",
-    "description": "Community marketing focused DeFi platform.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b1437c4c6b5ad30ff554c_btsscan.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "BTS",
-    "website": "https://bts.holdings/",
-    "explorers": [
-      {
-        "url": "https://btsscan.com",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "1320_": {
     "name": "AIA Testnet",
     "description": "Emerging payment financial public chain",
@@ -10288,23 +6735,6 @@
       }
     ]
   },
-  "1_": {
-    "name": "Inco",
-    "description": "Universal confidentiality layer for Web3, enabling the development of next-generation dApps, providing confidentiality to existing blockchains.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/6746032d34441de0a6e6d211_Inco.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.inco.org/",
-    "explorers": [
-      {
-        "url": "https://explorer.rivest.inco.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "81__": {
     "name": "Japan Open Chain",
     "description": "Project to create an open and transparent blockchain infrastructure.",
@@ -10318,57 +6748,6 @@
     "explorers": [
       {
         "url": "https://explorer.japanopenchain.org/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "1131__": {
-    "name": "Jellyfish Testnet",
-    "description": "SDK and ecosystem for building modern lite DeFi applications using TypeScript and JavaScript.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/6696c2943ebb8fdef1019fa8_Jellyfish.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://jellyfishsdk.com/",
-    "explorers": [
-      {
-        "url": "https://blockscout.changi.ocean.jellyfishsdk.com",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "8866__": {
-    "name": "Lumio",
-    "description": "Rollup technology suite that enables developers to build with any VM on any chain.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/66197b04192c1560286bac0c_lumio.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://lumio.io",
-    "explorers": [
-      {
-        "url": "https://explorer.lumio.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "7001__": {
-    "name": "NexQloud Mainnet",
-    "description": "NexQloud redefines cloud computing, utilizing idle global devices. It's sustainable, cost-effective, and immensely powerful.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e63cdbef056b76b335ecd_NexQloud.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.nexqloud.io/",
-    "explorers": [
-      {
-        "url": "https://scan.nexqloud.io/",
         "hostedBy": "self"
       }
     ]
@@ -10407,74 +6786,6 @@
       }
     ]
   },
-  "5______": {
-    "name": "QuarkChain",
-    "description": "A flexible, scalable, and user-oriented blockchain infrastructure using blockchain sharding technology.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e646c3570550072185a20_QuarkChain.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://quarkchain.io/",
-    "explorers": [
-      {
-        "url": "https://explorer.testnet.l2.quarkchain.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "78225__": {
-    "name": "Stack Mainnet",
-    "description": "Stack is building onchain loyalty programs to recognize and reward the relationships that matter.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e65495d93042e224984bb_Stack.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.stack.so/",
-    "explorers": [
-      {
-        "url": "https://explorer.stack.so/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "782251__": {
-    "name": "Stack Testnet",
-    "description": "Stack is building onchain loyalty programs to recognize and reward the relationships that matter.",
-    "logo": "https://cdn.prod.website-files.com/644a5b7efad46e3cd70deafb/670e65495d93042e224984bb_Stack.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": true,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://www.stack.so/",
-    "explorers": [
-      {
-        "url": "https://testnet.explorer.stack.so/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "112358_": {
-    "name": "Xterio",
-    "description": "Decentralized game publisher connecting games and players through $XTER.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/669a6c6928e0d54f2aa1a85c_Xterio.png",
-    "ecosystem": "BNB",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "BNB",
-    "website": "https://xter.io/",
-    "explorers": [
-      {
-        "url": "https://bnb.xterscan.io/",
-        "hostedBy": "self"
-      }
-    ]
-  },
   "5_______": {
     "name": "Ammer",
     "description": "Web3 Platform as a Service Solution",
@@ -10488,23 +6799,6 @@
     "explorers": [
       {
         "url": "https://explorer.ammer.network/",
-        "hostedBy": "self"
-      }
-    ]
-  },
-  "1125_": {
-    "name": "P12",
-    "description": "GUI Onchain Engine for onchain games and autonomous worlds.",
-    "logo": "https://uploads-ssl.webflow.com/644a5b7efad46e3cd70deafb/668b16272fd2fee2f2bc5cd8_p12.png",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": null,
-    "website": "https://p12.games",
-    "explorers": [
-      {
-        "url": "https://explorer.p12.games",
         "hostedBy": "self"
       }
     ]
@@ -10560,39 +6854,6 @@
       }
     ]
   },
-  "1093502521": {
-    "name": "Moonveil",
-    "description": "Gaming-centric Layer-2 blockchain platform designed to enhance Web3 gaming experiences",
-    "logo": "https://d2e6b8w31txsjq.cloudfront.net/Moonveil Logo-Gold-Square.png",
-    "ecosystem": "Polygon",
-    "isTestnet": true,
-    "layer": 2,
-    "rollupType": "zk",
-    "website": "https://moonveil.gg/",
-    "explorers": [
-      {
-        "url": "https://moonveil-testnet-blockscout.eu-north-2.gateway.fm/",
-        "hostedBy": "gateway"
-      }
-    ]
-  },
-  "1370": {
-    "name": "Ramestta",
-    "description": "Ramestta is a high-speed Layer 2 blockchain built on Polygon PoS, focused on scalable decentralized applications and RAMA coin economy.",
-    "ecosystem": ["Polygon"],
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "RAMA",
-    "website": "https://www.ramestta.com/",
-    "explorers": [
-      {
-        "url": "https://ramascan.com/",
-        "hostedBy": "self"
-      }
-    ],
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlBp6j3zKrobPEXOXGai2loMqYpBIAFWNHlg&s"
-  },
   "210425": {
     "name": "PlatON network",
     "description": "PlatON is an open financial infrastructure initiated and promoted by the LatticeX Foundation.",
@@ -10609,74 +6870,6 @@
         "hostedBy": "self"
       }
     ]
-  },
-  "1233": {
-    "name": "Fitochain",
-    "description": "EVM-compatible blockchain focused on low fees and AI-integrated tooling, secured with Proof of Stake plus commit-chain consensus.",
-    "ecosystem": ["Ethereum"],
-    "isTestnet": false,
-    "layer": 2,
-    "rollupType": null,
-    "native_currency": "FITO",
-    "website": "https://fitochain.com",
-    "explorers": [
-      {
-        "url": "https://explorer.fitochain.com",
-        "hostedBy": "self"
-      }
-    ],
-    "logo": "https://explorer.fitochain.com/assets/configs/network_logo.png"
-  },
-  "478549": {
-    "name": "Mintrax Mainnet",
-    "description": "A decentralized mining & token ecosystem powered by MTX.",
-    "ecosystem": ["Ethereum"],
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "MTX",
-    "website": "https://mintrax.network",
-    "explorers": [
-      {
-        "url": "https://explorer.mintrax.network",
-        "hostedBy": "self"
-      }
-    ],
-    "logo": "https://app.mintrax.network/images/MTT.png"
-  },
-  "12216": {
-    "name": "L2 Protocol",
-    "description": "Smart Contracts for Any Chain",
-    "ecosystem": ["Ethereum"],
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "L2P",
-    "website": "https://l2protocol.com",
-    "explorers": [
-      {
-        "url": "https://l2pscan.com",
-        "hostedBy": "self"
-      }
-    ],
-    "logo": "https://static.l2protocol.com/images/icon.svg"
-  },
-  "890": {
-    "name": "Capital Exchange",
-    "description": "CXM",
-    "ecosystem": ["Capital Exchange"],
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "CXM",
-    "website": "https://www.capitalexchange.markets",
-    "explorers": [
-      {
-        "url": "https://explorer.capitalexchange.net",
-        "hostedBy": "self"
-      }
-    ],
-    "logo": "https://capitalexchange.it/img/cxm1.png"
   },
   "181228": {
     "name": "HPP Sepolia",
@@ -10848,23 +7041,6 @@
       {
         "url": "https://explorer.saihchain.com",
         "hostedBy": "self"
-      }
-    ]
-  },
-  "778889": {
-    "name": "Unitsky String Technologies",
-    "description": "EVM-compatible chain (Chain ID 778889) with Clique PoA block production and on-chain Proof-of-Work token distribution via USSTMine v4. Permissionless GPU/CPU mining, 5-second blocks, public RPC and Blockscout explorer.",
-    "logo": "https://blockscout.byteboost.ru/icon.svg",
-    "ecosystem": "Ethereum",
-    "isTestnet": false,
-    "layer": 1,
-    "rollupType": null,
-    "native_currency": "UST",
-    "website": "https://147-45-143-23.sslip.io",
-    "explorers": [
-      {
-        "url": "https://blockscout.byteboost.ru",
-        "hostedBy": "self-hosted"
       }
     ]
   },
