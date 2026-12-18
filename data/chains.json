@@ -4019,6 +4019,23 @@
         "hostedBy": "caldera"
       }
     ]
+  },  
+  "5108": {
+    "name": "AnyChain Mainnet",
+    "description": "AnyChain is an EVM-compatible Layer 1 blockchain with 5-second blocks. ANC is its native gas currency.",
+    "logo": "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/679a9a295981b2d0a9b7445ce1b3d670e82d972d/anychainscan_icon.png",
+    "ecosystem": ["EVM"],
+    "isTestnet": false,
+    "layer": 1,
+    "rollupType": null,
+    "native_currency": "ANC",
+    "website": "https://anychain.network",
+    "explorers": [
+      {
+        "url": "https://anychainscan.com",
+        "hostedBy": "self"
+      }
+    ]
   },
   "5112": {
     "name": "Ham",
