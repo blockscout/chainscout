@@ -7318,5 +7318,22 @@
         "hostedBy": "self"
       }
     ]
+  },
+  "76401": {
+    "name": "LOG Chain",
+    "description": "LOG Chain is a Cosmos SDK EVM-compatible Layer 1 blockchain (chainId logchain-1 / EVM 76401) with native IBC interoperability and Blockscout explorer.",
+    "logo": "https://uselog.xyz/assets/png/log-token-256.png",
+    "ecosystem": ["Cosmos", "EVM"],
+    "isTestnet": false,
+    "layer": 1,
+    "rollupType": null,
+    "native_currency": "LOG",
+    "website": "https://uselog.xyz",
+    "explorers": [
+      {
+        "url": "https://scan.uselog.xyz",
+        "hostedBy": "self"
+      }
+    ]
   }
 }
