@@ -936,24 +936,6 @@
       }
     ]
   },
-  "300": {
-    "name": "ZKsync Era Sepolia Testnet",
-    "description": "ZKsync is a Layer-2 protocol that scales Ethereum with cutting-edge ZK tech",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/zksync-era.svg",
-    "ecosystem": "zkSync",
-    "isTestnet": true,
-    "layer": 2,
-    "settlementLayerChainId": "11155111",
-    "rollupType": null,
-    "native_currency": "ETH",
-    "website": "https://zksync.io/",
-    "explorers": [
-      {
-        "url": "https://zksync-sepolia.blockscout.com/",
-        "hostedBy": "blockscout"
-      }
-    ]
-  },
   "311": {
     "name": "OMAX",
     "description": "OMAX is a Layer 1 EVM-compatible chain with high throughput and low gas fees.",
@@ -1001,24 +983,6 @@
     "explorers": [
       {
         "url": "https://filecoin.blockscout.com/",
-        "hostedBy": "blockscout"
-      }
-    ]
-  },
-  "324": {
-    "name": "ZKsync Era",
-    "description": "ZKsync is a Layer-2 protocol that scales Ethereum with cutting-edge ZK tech",
-    "logo": "https://blockscout-icons.s3.us-east-1.amazonaws.com/zksync-era.svg",
-    "ecosystem": "zkSync",
-    "isTestnet": false,
-    "layer": 2,
-    "settlementLayerChainId": "11155111",
-    "rollupType": "zk",
-    "native_currency": "ETH",
-    "website": "https://zksync.io/",
-    "explorers": [
-      {
-        "url": "https://zksync.blockscout.com/",
         "hostedBy": "blockscout"
       }
     ]
