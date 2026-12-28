@@ -1,4 +1,42 @@
 {  
+  "80094": {
+    "name": "Berachain",
+    "description": "EVM-identical Layer 1 blockchain powered by Proof-of-Liquidity consensus.",
+    "logo": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/network-icons/berachain.svg",
+    "ecosystem": [
+      "Berachain"
+    ],
+    "isTestnet": false,
+    "layer": 1,
+    "rollupType": null,
+    "native_currency": "BERA",
+    "website": "https://www.berachain.com",
+    "explorers": [
+      {
+        "url": "https://bera.blockscout.com/",
+        "hostedBy": "blockscout"
+      }
+    ]
+  },
+  "80069": {
+    "name": "Berachain Bepolia",
+    "description": "Public testnet of Berachain, an EVM-identical Layer 1 powered by Proof-of-Liquidity consensus.",
+    "logo": "https://raw.githubusercontent.com/blockscout/frontend-configs/main/configs/network-icons/berachain.svg",
+    "ecosystem": [
+      "Berachain"
+    ],
+    "isTestnet": true,
+    "layer": 1,
+    "rollupType": null,
+    "native_currency": "BERA",
+    "website": "https://www.berachain.com",
+    "explorers": [
+      {
+        "url": "https://bera-bepolia.blockscout.com/",
+        "hostedBy": "blockscout"
+      }
+    ]
+  },
   "60531373273": {
     "name": "Latheon Testnet",
     "description": "Test chain of Latheon, a zero-knowledge privacy protocol: shielded pools with selective disclosure to an auditor. Testnet only; the native coin LTH has no value.",
