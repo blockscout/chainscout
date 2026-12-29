@@ -50,7 +50,6 @@ const ExplorerDropdown: React.FC<ExplorerDropdownProps> = ({ isMobile = false, o
             { href: 'https://optimism.blockscout.com/', text: 'Optimism' },
             { href: 'https://eth.blockscout.com/', text: 'Ethereum' },
             { href: 'https://etc.blockscout.com/', text: 'Ethereum Classic' },
-            { href: 'https://zksync.blockscout.com/', text: 'zkSync Era' },
             { href: 'https://base.blockscout.com/', text: 'Base' },
             { href: 'https://gnosis.blockscout.com/', text: 'Gnosis' },
           ].map(({ href, text }) => (
